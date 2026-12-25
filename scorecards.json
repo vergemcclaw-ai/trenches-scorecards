@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-25T13:00:38.881812+00:00",
+ "updated": "2026-12-25T19:01:34.299420+00:00",
  "count": 100,
  "cards": [
+  {
+   "ts": "2026-12-25T19:00:45+00:00",
+   "chain": "base",
+   "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "price_usd": "32.44",
+   "fdv": 2640891591,
+   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce",
+   "score": 76,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Contract mintable \u2014 infinite supply button exists",
+     "pts": 12
+    },
+    {
+     "sev": "MED",
+     "text": "Contract has an owner with powers",
+     "pts": 6
+    },
+    {
+     "sev": "MED",
+     "text": "Repeat-offender cluster: 2 of this token's holders also bag 0x311935cd\u2026 in our database",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 7600085,
+    "vol24_usd": 256400,
+    "dex": "aerodrome",
+    "age_hours": 16730.3,
+    "top1_pct": 0.3,
+    "top10_pct": 0.9
+   },
+   "forensics": {
+    "holders": [
+     {
+      "address": "0x0000000000000000000000000000000000000000",
+      "pct": 0.29
+     },
+     {
+      "address": "0x321b7ff75154472b18edb199033ff4d116f340ff",
+      "pct": 0.29
+     },
+     {
+      "address": "0x2d8cb8dc596dad0e1e34e2042e7ae6df93b11524",
+      "pct": 0.18
+     },
+     {
+      "address": "0x4665883f3adb708f301ba75764d39ad0cd2a4d84",
+      "pct": 0.08
+     },
+     {
+      "address": "0x0810a411a9c4f4c9dd0cb5d95dfb9aa95a02f043",
+      "pct": 0.02
+     },
+     {
+      "address": "0xb3c89592d84ae6adb6a1aa41515ac14ec822b175",
+      "pct": 0.01
+     },
+     {
+      "address": "0xee5b5b923ffce93a870b3104b7ca09c3db80047a",
+      "pct": 0.01
+     },
+     {
+      "address": "0xd201266154f0f69c93fbfed1a5945e0dc7043da0",
+      "pct": 0.01
+     },
+     {
+      "address": "0x419eedf956b684521a463252e9a90ba915615eab",
+      "pct": 0.01
+     },
+     {
+      "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+      "pct": 0.01
+     }
+    ],
+    "overlap": [
+     {
+      "mint": "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
+      "shared": [
+       "0xbbbbbbbbbb",
+       "0xbbbbbbbbbb"
+      ]
+     }
+    ],
+    "funders": [],
+    "syndicates": []
+   },
+   "_file": "VVV_1798225261.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136537812338131436",
+   "posted_ts": "2026-12-25T19:01:28.692920+00:00"
+  },
   {
    "ts": "2026-12-25T13:00:10+00:00",
    "chain": "solana",
@@ -14049,42 +14145,6 @@
     "insider_holders": 0
    },
    "_file": "JELLYT_1798195103.json",
-   "tweet_url": null,
-   "posted_ts": null
-  },
-  {
-   "ts": "2026-12-25T10:38:20+00:00",
-   "chain": "base",
-   "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "symbol": "VVV",
-   "name": "Venice Token",
-   "price_usd": "33.12",
-   "fdv": 2695878110,
-   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce",
-   "score": 82,
-   "verdict": "CLEAN",
-   "verdict_class": "clean",
-   "flags": [
-    {
-     "sev": "HIGH",
-     "text": "Contract mintable \u2014 infinite supply button exists",
-     "pts": 12
-    },
-    {
-     "sev": "MED",
-     "text": "Contract has an owner with powers",
-     "pts": 6
-    }
-   ],
-   "stats": {
-    "liquidity_usd": 7790694,
-    "vol24_usd": 366110,
-    "dex": "aerodrome",
-    "age_hours": 16721.9,
-    "top1_pct": 0.3,
-    "top10_pct": 0.9
-   },
-   "_file": "VVV_1798195100.json",
    "tweet_url": null,
    "posted_ts": null
   },
