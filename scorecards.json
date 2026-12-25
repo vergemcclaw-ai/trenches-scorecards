@@ -1,7 +1,192 @@
 {
- "updated": "2026-12-25T12:40:19.940098+00:00",
+ "updated": "2026-12-25T13:00:38.881812+00:00",
  "count": 100,
  "cards": [
+  {
+   "ts": "2026-12-25T13:00:10+00:00",
+   "chain": "solana",
+   "address": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "symbol": "2099",
+   "name": "Solana 2099",
+   "price_usd": "0.00006789",
+   "fdv": 67774,
+   "url": "https://dexscreener.com/solana/9mtoeb1eyb6r36ttktzt9kx6lp4tshdikrnv62rakosk",
+   "score": 72,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 15.1%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 1073 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Deployer has a body count: 2 dead tokens out of 4 launched",
+     "pts": 6
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 107x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 19072,
+    "vol24_usd": 2046885,
+    "dex": "pumpswap",
+    "age_hours": 9.5,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 15.1,
+    "top10_pct": 29.6,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "J2UwNMdZ8hzQqNo8r3d3kdMcHfd36wSuY8yfxQixVERL",
+    "holders": [
+     {
+      "address": "J6Erb7kZvH1zDeRnokPMytmhGGxfhmVLywKKegpL68zE",
+      "pct": 15.09,
+      "insider": false
+     },
+     {
+      "address": "3bLNwYktVymsYP6naZRK7cVpFKkYFVbjpmgQrZmNxYU5",
+      "pct": 2.74,
+      "insider": false
+     },
+     {
+      "address": "FHvRFan54v5J2HJR8iaFQkqLEEpKLbcsSZ2kvaeWYo1C",
+      "pct": 2.52,
+      "insider": false
+     },
+     {
+      "address": "3FUKN4oTPgUSSkqcmvEbMhu8TGHKMvx9XAANXWzmskwr",
+      "pct": 1.66,
+      "insider": false
+     },
+     {
+      "address": "3iuNZgecDewza79HtByZxFrvAeXDx2PFFZFj6PykcoYg",
+      "pct": 1.56,
+      "insider": false
+     },
+     {
+      "address": "ABwY6xHtvPrUuNvCC2kZF3qppQjmAUV7XYkMmzydbyVq",
+      "pct": 1.54,
+      "insider": false
+     },
+     {
+      "address": "F6Vo54WtNFe7NzRw2yPPpZ5yJxXEVT7xwtAN956dZnEQ",
+      "pct": 1.28,
+      "insider": false
+     },
+     {
+      "address": "2SXmJ8xV32rHsxefdQDsyBV3mSkQViCgVJStyGw7PN8v",
+      "pct": 1.16,
+      "insider": false
+     },
+     {
+      "address": "5da81v176oGfhL2omPNv3TmN37mbEdf1ZAkWrar74Aau",
+      "pct": 1.05,
+      "insider": false
+     },
+     {
+      "address": "Bwi8XGhaBd6aPhuQs6G3Sb2YUZLCA6Li9YA4y6fn7oce",
+      "pct": 1.03,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "J6Erb7kZvH1zDeRnokPMytmhGGxfhmVLywKKegpL68zE",
+      "pct": 15.09,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "5sB2GP4dRW5TtPq2AHSjLSBskXURDEDsBxSHfCAMwvfx"
+     },
+     {
+      "address": "3bLNwYktVymsYP6naZRK7cVpFKkYFVbjpmgQrZmNxYU5",
+      "pct": 2.74,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "FHvRFan54v5J2HJR8iaFQkqLEEpKLbcsSZ2kvaeWYo1C",
+      "pct": 2.52,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "81avFJPSBFSCD7KLGY7v2teteRt7NkYvAuHjNvNXDFCo"
+     },
+     {
+      "address": "3FUKN4oTPgUSSkqcmvEbMhu8TGHKMvx9XAANXWzmskwr",
+      "pct": 1.66,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "3iuNZgecDewza79HtByZxFrvAeXDx2PFFZFj6PykcoYg",
+      "pct": 1.56,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "ABwY6xHtvPrUuNvCC2kZF3qppQjmAUV7XYkMmzydbyVq",
+      "pct": 1.54,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "F6Vo54WtNFe7NzRw2yPPpZ5yJxXEVT7xwtAN956dZnEQ",
+      "pct": 1.28,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "2SXmJ8xV32rHsxefdQDsyBV3mSkQViCgVJStyGw7PN8v",
+      "pct": 1.16,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "APSXgDne6B5m7QQobnp8tPQdkDTa19ec7pRoDvXYKQRu"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "J2UwNMdZ8hzQqNo8r3d3kdMcHfd36wSuY8yfxQixVERL",
+     "n_tx_total": 18,
+     "n_mints": 4,
+     "n_checked": 4,
+     "live": 2,
+     "dead": 2,
+     "zombie": 0,
+     "dead_rate": 0.5,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112",
+      "Ao7jyoYR6DHCZpEzKH4hfCJnDLiWkdY7jCmMoAXJpump",
+      "F75c6Jvpit2F4c2Qaour3yGeCPM21rq5UDUAiyu5pump",
+      "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump"
+     ],
+     "first_tx_ts": 1798078863,
+     "last_tx_ts": 1798189255
+    }
+   },
+   "_file": "2099_1798203611.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136446975298142386",
+   "posted_ts": "2026-12-25T13:00:33.917405+00:00"
+  },
   {
    "ts": "2026-12-25T12:40:18+00:00",
    "chain": "solana",
@@ -199,8 +384,8 @@
     }
    },
    "_file": "SKYNET_1798202418.json",
-   "tweet_url": null,
-   "posted_ts": null
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136443889221521717",
+   "posted_ts": "2026-12-25T12:48:18.119649+00:00"
   },
   {
    "ts": "2026-12-25T12:39:06+00:00",
@@ -409,8 +594,8 @@
     }
    },
    "_file": "TRUMPXMAS_1798202346.json",
-   "tweet_url": null,
-   "posted_ts": null
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136443094434447453",
+   "posted_ts": "2026-12-25T12:45:08.802177+00:00"
   },
   {
    "ts": "2026-12-25T12:37:00+00:00",
@@ -614,8 +799,8 @@
     }
    },
    "_file": "USDG_1798202220.json",
-   "tweet_url": null,
-   "posted_ts": null
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136442275475620205",
+   "posted_ts": "2026-12-25T12:41:53.371312+00:00"
   },
   {
    "ts": "2026-12-25T12:35:45+00:00",
@@ -1020,8 +1205,8 @@
     }
    },
    "_file": "GPRO_1798201935.json",
-   "tweet_url": null,
-   "posted_ts": null
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136442684583870882",
+   "posted_ts": "2026-12-25T12:43:31.079074+00:00"
   },
   {
    "ts": "2026-12-25T12:31:40+00:00",
@@ -1440,8 +1625,8 @@
     }
    },
    "_file": "USQR_1798201855.json",
-   "tweet_url": null,
-   "posted_ts": null
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136444074253242639",
+   "posted_ts": "2026-12-25T12:54:16.563779+00:00"
   },
   {
    "ts": "2026-12-25T12:29:50+00:00",
@@ -10719,8 +10904,8 @@
     }
    },
    "_file": "wobbles_1798200350.json",
-   "tweet_url": null,
-   "posted_ts": null
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136444298094845958",
+   "posted_ts": "2026-12-25T12:49:55.785674+00:00"
   },
   {
    "ts": "2026-12-25T12:04:56+00:00",
@@ -13818,47 +14003,6 @@
     "top10_pct": 0.8
    },
    "_file": "AERO_1798195171.json",
-   "tweet_url": null,
-   "posted_ts": null
-  },
-  {
-   "ts": "2026-12-25T10:38:25+00:00",
-   "chain": "solana",
-   "address": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
-   "symbol": "2099",
-   "name": "Solana 2099",
-   "price_usd": "0.0001747",
-   "fdv": 174406,
-   "url": "https://dexscreener.com/solana/9mtoeb1eyb6r36ttktzt9kx6lp4tshdikrnv62rakosk",
-   "score": 90,
-   "verdict": "CLEAN",
-   "verdict_class": "clean",
-   "flags": [
-    {
-     "sev": "HIGH",
-     "text": "RugCheck graph detected 1070 insider network(s)",
-     "pts": 10
-    },
-    {
-     "sev": "LOW",
-     "text": "Volume/Liq ratio 62x \u2014 wash-trading smell",
-     "pts": 0
-    }
-   ],
-   "stats": {
-    "liquidity_usd": 30713,
-    "vol24_usd": 1901756,
-    "dex": "pumpswap",
-    "age_hours": 7.2,
-    "mint_revoked": true,
-    "freeze_revoked": true,
-    "creator_pct": 0.0,
-    "launchpad": "Pump.Fun",
-    "top1_pct": 9.5,
-    "top10_pct": 26.3,
-    "insider_holders": 0
-   },
-   "_file": "2099_1798195105.json",
    "tweet_url": null,
    "posted_ts": null
   },
