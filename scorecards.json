@@ -1,0 +1,352 @@
+{
+ "updated": "2026-12-25T09:00:22.062683+00:00",
+ "count": 7,
+ "cards": [
+  {
+   "ts": "2026-12-25T07:00:08+00:00",
+   "chain": "solana",
+   "address": "6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump",
+   "symbol": "STAMPED",
+   "name": "The Living Archive",
+   "price_usd": "0.00002109",
+   "fdv": 20889,
+   "url": "https://dexscreener.com/solana/arsc2jvswqhehvtbldexiujijmtr7uqkdhwgwvi5hsjc",
+   "score": 45,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 24.0% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 51.4% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 8 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Thin liquidity ($8,525)",
+     "pts": 8
+    },
+    {
+     "sev": "MED",
+     "text": "Creator holds 1.7%",
+     "pts": 5
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 8525,
+    "vol24_usd": 42193,
+    "dex": "pumpswap",
+    "age_hours": null,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 1.7,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 24.0,
+    "top10_pct": 51.4,
+    "insider_holders": 0
+   },
+   "_file": "STAMPED_1798182010.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136356379925651502",
+   "posted_ts": "2026-12-25T07:00:33.731335+00:00"
+  },
+  {
+   "ts": "2026-12-25T02:15:59+00:00",
+   "chain": "solana",
+   "address": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+   "symbol": "Santa",
+   "name": "Santa Claus",
+   "price_usd": "0.00003813",
+   "fdv": 38103,
+   "url": "https://dexscreener.com/solana/azqvhqnywughxtsgbueptztnctq3q8ftwnmffwrcu6od",
+   "score": 44,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 21.4% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 49.9% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 223 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Thin liquidity ($14,415)",
+     "pts": 8
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 14415,
+    "vol24_usd": 99639,
+    "dex": "pumpswap",
+    "age_hours": 143.0,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 21.4,
+    "top10_pct": 49.9,
+    "insider_holders": 0
+   },
+   "_file": "Santa_1798164965.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136284890706677777",
+   "posted_ts": "2026-12-25T02:16:29.027164+00:00"
+  },
+  {
+   "ts": "2026-12-25T02:00:28+00:00",
+   "chain": "solana",
+   "address": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
+   "symbol": "KEKIUS",
+   "name": "Kekius Maximus",
+   "price_usd": "0.0002517",
+   "fdv": 251745,
+   "url": "https://dexscreener.com/solana/d82cfwxyfnnsmwmpnamtxm6t2uw3ngx7n4zx9of3m3nf",
+   "score": 47,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 56.6% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 72.3% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 4 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    },
+    {
+     "sev": "MED",
+     "text": "Creator holds 1.0%",
+     "pts": 5
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 33808,
+    "vol24_usd": 297149,
+    "dex": "raydium",
+    "age_hours": 9.1,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 1.0,
+    "launchpad": "Raydium",
+    "top1_pct": 56.6,
+    "top10_pct": 72.3,
+    "insider_holders": 0
+   },
+   "_file": "KEKIUS_1798164031.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136280933015937152",
+   "posted_ts": "2026-12-25T02:00:45.414614+00:00"
+  },
+  {
+   "ts": "2026-12-25T01:48:06+00:00",
+   "chain": "solana",
+   "address": "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump",
+   "symbol": "Christmas",
+   "name": "Christmas",
+   "price_usd": "0.000005876",
+   "fdv": 5866,
+   "url": "https://dexscreener.com/solana/4d2awswzygka3sl7rnpnmwz1kqh9phynyqjhqndfpagw",
+   "score": 44,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 45.9% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 72.9% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 74 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Thin liquidity ($4,127)",
+     "pts": 8
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 62x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 4127,
+    "vol24_usd": 254510,
+    "dex": "pumpswap",
+    "age_hours": 22.7,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 45.9,
+    "top10_pct": 72.9,
+    "insider_holders": 0
+   },
+   "_file": "Christmas_1798163289.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136275493615997426",
+   "posted_ts": "2026-12-25T01:45:00Z"
+  },
+  {
+   "ts": "2026-12-25T01:30:50+00:00",
+   "chain": "solana",
+   "address": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "symbol": "Jesus",
+   "name": "So Did Jesus",
+   "price_usd": "0.0001604",
+   "fdv": 160331,
+   "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
+   "score": 72,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 12.8%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 885 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 30.7%",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 37639,
+    "vol24_usd": 125125,
+    "dex": "pumpswap",
+    "age_hours": 500.0,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 12.8,
+    "top10_pct": 30.7,
+    "insider_holders": 0
+   },
+   "_file": "Jesus_1798162250.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T01:30:46+00:00",
+   "chain": "solana",
+   "address": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
+   "symbol": "JESUS",
+   "name": "JESUS 1225",
+   "price_usd": "0.00006930",
+   "fdv": 69232,
+   "url": "https://dexscreener.com/solana/6rnug2pzfr5qha5juzxbqln5m2mdfkhdjlcdnrpgfkn",
+   "score": 78,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 13.4%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 55 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 16794,
+    "vol24_usd": 280144,
+    "dex": "pumpswap",
+    "age_hours": 8.8,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 13.4,
+    "top10_pct": 27.7,
+    "insider_holders": 0
+   },
+   "_file": "JESUS_1798162246.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T01:30:43+00:00",
+   "chain": "solana",
+   "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+   "symbol": "ZOGE",
+   "name": "ZOGE",
+   "price_usd": "0.001532",
+   "fdv": 1532803,
+   "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+   "score": 100,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [],
+   "stats": {
+    "liquidity_usd": 85336,
+    "vol24_usd": 111544,
+    "dex": "raydium",
+    "age_hours": 411.0,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "StonkFun",
+    "top1_pct": 5.4,
+    "top10_pct": 25.5,
+    "insider_holders": 0
+   },
+   "_file": "ZOGE_1798162243.json",
+   "tweet_url": null,
+   "posted_ts": null
+  }
+ ]
+}
