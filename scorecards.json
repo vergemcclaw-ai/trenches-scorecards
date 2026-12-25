@@ -1,7 +1,610 @@
 {
- "updated": "2026-12-25T09:04:59.100427+00:00",
- "count": 8,
+ "updated": "2026-12-25T10:38:27.263642+00:00",
+ "count": 24,
  "cards": [
+  {
+   "ts": "2026-12-25T10:38:25+00:00",
+   "chain": "solana",
+   "address": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "symbol": "2099",
+   "name": "Solana 2099",
+   "price_usd": "0.0001747",
+   "fdv": 174406,
+   "url": "https://dexscreener.com/solana/9mtoeb1eyb6r36ttktzt9kx6lp4tshdikrnv62rakosk",
+   "score": 90,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 1070 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 62x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 30713,
+    "vol24_usd": 1901756,
+    "dex": "pumpswap",
+    "age_hours": 7.2,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 9.5,
+    "top10_pct": 26.3,
+    "insider_holders": 0
+   },
+   "_file": "2099_1798195105.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:23+00:00",
+   "chain": "solana",
+   "address": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+   "symbol": "JELLYT",
+   "name": "JellyTerminal",
+   "price_usd": "0.0009126",
+   "fdv": 911601,
+   "url": "https://dexscreener.com/solana/agxsvbl9y1ces68jf8n5agutauv9qtuxqgyschfhtsmv",
+   "score": 84,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 210 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 37x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 74083,
+    "vol24_usd": 2769948,
+    "dex": "pumpswap",
+    "age_hours": null,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 6.6,
+    "top10_pct": 25.0,
+    "insider_holders": 0
+   },
+   "_file": "JELLYT_1798195103.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:20+00:00",
+   "chain": "base",
+   "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "price_usd": "33.12",
+   "fdv": 2695878110,
+   "url": "https://dexscreener.com/base/0x01784ef301d79e4b2df3a21ad9a536d4cf09a5ce",
+   "score": 82,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Contract mintable \u2014 infinite supply button exists",
+     "pts": 12
+    },
+    {
+     "sev": "MED",
+     "text": "Contract has an owner with powers",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 7790694,
+    "vol24_usd": 366110,
+    "dex": "aerodrome",
+    "age_hours": 16721.9,
+    "top1_pct": 0.3,
+    "top10_pct": 0.9
+   },
+   "_file": "VVV_1798195100.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:18+00:00",
+   "chain": "solana",
+   "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+   "symbol": "HELP",
+   "name": "HELP SOMEBODY",
+   "price_usd": "0.002891",
+   "fdv": 2887370,
+   "url": "https://dexscreener.com/solana/htzpycxwlnomgpn4fn18bbxivged99xsvwvhdqvhcq44",
+   "score": 52,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 66.9% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 75.3% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 67 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 27x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 121629,
+    "vol24_usd": 3305531,
+    "dex": "pumpswap",
+    "age_hours": 2.7,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 66.9,
+    "top10_pct": 75.3,
+    "insider_holders": 0
+   },
+   "_file": "HELP_1798195098.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:16+00:00",
+   "chain": "base",
+   "address": "0xcb585250f852c6c6bf90434ab21a00f02833a4af",
+   "symbol": "cbXRP",
+   "name": "Coinbase Wrapped XRP",
+   "price_usd": "0.8278",
+   "fdv": 140577510,
+   "url": "https://dexscreener.com/base/0x2db44af24dab2578e448aa2c6402c1bea52d0066",
+   "score": 88,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Contract has an owner with powers",
+     "pts": 6
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 4872759,
+    "vol24_usd": 195752,
+    "dex": "uniswap",
+    "age_hours": 1095.4,
+    "top1_pct": 0.8,
+    "top10_pct": 0.9
+   },
+   "_file": "cbXRP_1798195096.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:13+00:00",
+   "chain": "base",
+   "address": "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
+   "symbol": "SOL",
+   "name": "Solana",
+   "price_usd": "62.60",
+   "fdv": 23474723,
+   "url": "https://dexscreener.com/base/0xab07de353e15b80fa3b4224d5c8fdf3ac9f50670",
+   "score": 94,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Contract has an owner with powers",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 729244,
+    "vol24_usd": 2379290,
+    "dex": "pancakeswap",
+    "age_hours": 9246.9,
+    "top1_pct": 0.6,
+    "top10_pct": 0.8
+   },
+   "_file": "SOL_1798195093.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:11+00:00",
+   "chain": "solana",
+   "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "symbol": "BIRB",
+   "name": "Moonbirds",
+   "price_usd": "0.1076",
+   "fdv": 107606476,
+   "url": "https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
+   "score": 58,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 25.0% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 84.9% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 2389 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 1759244,
+    "vol24_usd": 4622721,
+    "dex": "raydium",
+    "age_hours": 7943.8,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 25.0,
+    "top10_pct": 84.9,
+    "insider_holders": 0
+   },
+   "_file": "BIRB_1798195091.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:09+00:00",
+   "chain": "solana",
+   "address": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+   "symbol": "WETH",
+   "name": "Wrapped Ether (Wormhole)",
+   "price_usd": "15890020.68",
+   "fdv": 1383545628620,
+   "url": "https://dexscreener.com/solana/ckswehzs3tm5c6llaluqjybdqnmawcjnuyn3uwmnxbvt",
+   "score": 47,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 65.5% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Mint authority LIVE \u2014 dev can mint infinite supply",
+     "pts": 15
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 75.9% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 16380737,
+    "vol24_usd": 2466344,
+    "dex": "meteora",
+    "age_hours": 4835.0,
+    "mint_revoked": false,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 65.5,
+    "top10_pct": 75.9,
+    "insider_holders": 0
+   },
+   "_file": "WETH_1798195089.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:06+00:00",
+   "chain": "base",
+   "address": "0xb2000000000000000000004884b426556b92883d",
+   "symbol": "MSTRc",
+   "name": "Strategy Inc.",
+   "price_usd": "67.43",
+   "fdv": 2127350,
+   "url": "https://dexscreener.com/base/0x988b949de9d3a3d2172f22c19694c7a5148c9e87",
+   "score": 94,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 537981,
+    "vol24_usd": 6505878,
+    "dex": "aero",
+    "age_hours": null,
+    "top1_pct": 0.1,
+    "top10_pct": 0.6
+   },
+   "_file": "MSTRc_1798195086.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:03+00:00",
+   "chain": "base",
+   "address": "0xb2000000000000000000007b9fcbd005511acbd5",
+   "symbol": "SPCXc",
+   "name": "Space Exploration Technologies Corp.",
+   "price_usd": "154.41",
+   "fdv": 5225364,
+   "url": "https://dexscreener.com/base/0x880db7dda4407d99508574e680d067d1164b3cfe",
+   "score": 100,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [],
+   "stats": {
+    "liquidity_usd": 1481895,
+    "vol24_usd": 6718116,
+    "dex": "aero",
+    "age_hours": null,
+    "top1_pct": 0.4,
+    "top10_pct": 0.8
+   },
+   "_file": "SPCXc_1798195083.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:38:01+00:00",
+   "chain": "base",
+   "address": "0xb2000000000000000000008bc8786b856e61707c",
+   "symbol": "METAc",
+   "name": "Meta Platforms Inc.",
+   "price_usd": "733.44",
+   "fdv": 8034057,
+   "url": "https://dexscreener.com/base/0xd072410fa13d242e1d53721bcf7af02e3455dc96",
+   "score": 100,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [],
+   "stats": {
+    "liquidity_usd": 1295560,
+    "vol24_usd": 8373837,
+    "dex": "aero",
+    "age_hours": null,
+    "top1_pct": 0.8,
+    "top10_pct": 0.9
+   },
+   "_file": "METAc_1798195081.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:37:59+00:00",
+   "chain": "base",
+   "address": "0xb200000000000000000000397293cb8cda9a10c5",
+   "symbol": "SNDKc",
+   "name": "Sandisk Corporation",
+   "price_usd": "701.96",
+   "fdv": 1987475,
+   "url": "https://dexscreener.com/base/0x2836e062a3fe75943a7f4a552e2365b98e414e75",
+   "score": 100,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [],
+   "stats": {
+    "liquidity_usd": 1312006,
+    "vol24_usd": 11121482,
+    "dex": "aero",
+    "age_hours": null,
+    "top1_pct": 0.4,
+    "top10_pct": 0.8
+   },
+   "_file": "SNDKc_1798195079.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:37:57+00:00",
+   "chain": "base",
+   "address": "0xb20000000000000000000016e38fd364d271ba28",
+   "symbol": "ANTc",
+   "name": "Anthropic, PBC",
+   "price_usd": "157.88",
+   "fdv": 2386869,
+   "url": "https://dexscreener.com/base/0x599c4225fe90214795a0be228d20d7680f8ced15",
+   "score": 94,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 1264538,
+    "vol24_usd": 17132598,
+    "dex": "aero",
+    "age_hours": null,
+    "top1_pct": 0.2,
+    "top10_pct": 0.6
+   },
+   "_file": "ANTc_1798195077.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:37:55+00:00",
+   "chain": "solana",
+   "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "price_usd": "820.21",
+   "fdv": 20257,
+   "url": "https://dexscreener.com/solana/2tagfogn8jrwwtnsgkua6wut5xdv1imezfedmor68x9c",
+   "score": 63,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Mint authority LIVE \u2014 dev can mint infinite supply",
+     "pts": 15
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 12 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 31.9%",
+     "pts": 6
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 5365361,
+    "vol24_usd": 17678140,
+    "dex": "orca",
+    "age_hours": 10375.2,
+    "mint_revoked": false,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 4.3,
+    "top10_pct": 31.9,
+    "insider_holders": 0
+   },
+   "_file": "ZEC_1798195075.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:37:52+00:00",
+   "chain": "base",
+   "address": "0xb20000000000000000000078ee7ce2fe4908108c",
+   "symbol": "CLUB",
+   "name": "Clubbed to Death - from \"The Matrix\"",
+   "price_usd": "10.87",
+   "fdv": 10877567448,
+   "url": "https://dexscreener.com/base/0xff5368dba041157c5c64dde1ccb64e74027e782a4fd6d7045c6b2a6862603e61",
+   "score": 94,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 9789810704,
+    "vol24_usd": 0,
+    "dex": "uniswap",
+    "age_hours": 2532.1,
+    "top1_pct": 0.5,
+    "top10_pct": 0.8
+   },
+   "_file": "CLUB_1798195072.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T10:37:50+00:00",
+   "chain": "base",
+   "address": "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9",
+   "symbol": "GEN",
+   "name": "GenLayer",
+   "price_usd": "0.02565",
+   "fdv": 15677296,
+   "url": "https://dexscreener.com/base/0x4760b87bd7d5babeab498987b94541f00ce8f04d",
+   "score": 82,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Contract mintable \u2014 infinite supply button exists",
+     "pts": 12
+    },
+    {
+     "sev": "MED",
+     "text": "Contract has an owner with powers",
+     "pts": 6
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 33x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 895775,
+    "vol24_usd": 29951338,
+    "dex": "aero",
+    "age_hours": null,
+    "top1_pct": 0.2,
+    "top10_pct": 0.9
+   },
+   "_file": "GEN_1798195070.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
   {
    "ts": "2026-12-25T09:03:59+00:00",
    "chain": "solana",
