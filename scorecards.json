@@ -1,7 +1,204 @@
 {
- "updated": "2026-12-25T11:00:49.962230+00:00",
- "count": 24,
+ "updated": "2026-12-25T11:27:08.129071+00:00",
+ "count": 25,
  "cards": [
+  {
+   "ts": "2026-12-25T11:26:42+00:00",
+   "chain": "solana",
+   "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "price_usd": "814.80",
+   "fdv": 20123,
+   "url": "https://dexscreener.com/solana/2tagfogn8jrwwtnsgkua6wut5xdv1imezfedmor68x9c",
+   "score": 55,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Mint authority LIVE \u2014 dev can mint infinite supply",
+     "pts": 15
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 12 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "HIGH",
+     "text": "Syndicate detected: 2 top holders all bankrolled by the same wallet (HS2hsVpjV5mz\u2026)",
+     "pts": 8
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 32.1%",
+     "pts": 6
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 5339811,
+    "vol24_usd": 17375959,
+    "dex": "orca",
+    "age_hours": 10376.0,
+    "mint_revoked": false,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 4.3,
+    "top10_pct": 32.1,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds",
+    "holders": [
+     {
+      "address": "3pDpC7rRmrPRPvGRaGLJH8wzRUc4B1vHVZ574xPp82BB",
+      "pct": 4.3,
+      "insider": false
+     },
+     {
+      "address": "7muPXroaziH8RTD62Ea4gQ3NuAPZswf8Gj7iuPZ6Ae6Y",
+      "pct": 4.29,
+      "insider": false
+     },
+     {
+      "address": "JBfVhBm7qjonXjL71kUNz4qWcfhN6iPMuUdQWvk8uMAt",
+      "pct": 4.21,
+      "insider": false
+     },
+     {
+      "address": "9suGnMmuD5Tp8mwFhP5gw6q1todrCUasfcoHEhcjYN4o",
+      "pct": 3.98,
+      "insider": false
+     },
+     {
+      "address": "GfgoYak3eDXHby3f8UnFnRHaZYACw3N3oPn8SWKQcwm4",
+      "pct": 3.36,
+      "insider": false
+     },
+     {
+      "address": "AXSoKvbXxbAyCUg56wRgJLMgPBFpmhqTqvaTR7zs9uEd",
+      "pct": 3.18,
+      "insider": false
+     },
+     {
+      "address": "AbPTQH3jPZUfZYfyPmMhEPvD2tMuWjcFsgVjMbMvdTZ6",
+      "pct": 3.15,
+      "insider": false
+     },
+     {
+      "address": "Ac9hRA3uNcDXEhKkb7Wr7mYbZgAHVYKGW5zK36RDBWuL",
+      "pct": 3.0,
+      "insider": false
+     },
+     {
+      "address": "286rooUyx3xswATm7xKvjMLUkEH4KDyoBEvY2HvitjAX",
+      "pct": 1.49,
+      "insider": false
+     },
+     {
+      "address": "6dcU4VyFyHKKkFy4jvEUSbaFeg1LVaL1JYnLZWwgtp6u",
+      "pct": 1.19,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "3pDpC7rRmrPRPvGRaGLJH8wzRUc4B1vHVZ574xPp82BB",
+      "pct": 4.3,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "HS2hsVpjV5mzvV8FBcZjis8zUQAK3ZYC9sGToxBx679a"
+     },
+     {
+      "address": "7muPXroaziH8RTD62Ea4gQ3NuAPZswf8Gj7iuPZ6Ae6Y",
+      "pct": 4.29,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "JBfVhBm7qjonXjL71kUNz4qWcfhN6iPMuUdQWvk8uMAt",
+      "pct": 4.21,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9suGnMmuD5Tp8mwFhP5gw6q1todrCUasfcoHEhcjYN4o",
+      "pct": 3.98,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "HS2hsVpjV5mzvV8FBcZjis8zUQAK3ZYC9sGToxBx679a"
+     },
+     {
+      "address": "GfgoYak3eDXHby3f8UnFnRHaZYACw3N3oPn8SWKQcwm4",
+      "pct": 3.36,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "AXSoKvbXxbAyCUg56wRgJLMgPBFpmhqTqvaTR7zs9uEd",
+      "pct": 3.18,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "AbPTQH3jPZUfZYfyPmMhEPvD2tMuWjcFsgVjMbMvdTZ6",
+      "pct": 3.15,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "Ac9hRA3uNcDXEhKkb7Wr7mYbZgAHVYKGW5zK36RDBWuL",
+      "pct": 3.0,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [
+     {
+      "funder": "HS2hsVpjV5mzvV8FBcZjis8zUQAK3ZYC9sGToxBx679a",
+      "wallets": [
+       "3pDpC7rRmrPR",
+       "9suGnMmuD5Tp"
+      ]
+     }
+    ],
+    "deployer": {
+     "creator": "FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds",
+     "n_tx_total": 1000,
+     "n_mints": 3,
+     "n_checked": 3,
+     "live": 3,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8"
+     ],
+     "first_tx_ts": 1798183880,
+     "last_tx_ts": 1798197972
+    }
+   },
+   "_file": "ZEC_1798198005.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136423461514092887",
+   "posted_ts": "2026-12-25T11:27:07.836079+00:00"
+  },
   {
    "ts": "2026-12-25T10:59:22+00:00",
    "chain": "solana",
