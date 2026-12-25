@@ -1,7 +1,4206 @@
 {
- "updated": "2026-12-25T12:17:32.345132+00:00",
- "count": 65,
+ "updated": "2026-12-25T12:25:32.572291+00:00",
+ "count": 89,
  "cards": [
+  {
+   "ts": "2026-12-25T12:25:30+00:00",
+   "chain": "solana",
+   "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "symbol": "Punch",
+   "name": "\u30d1\u30f3\u30c1",
+   "price_usd": "0.0007030",
+   "fdv": 702849,
+   "url": "https://dexscreener.com/solana/a6khmifzn9am7vkbtvp4fzny9bco2jp63r9dphaw1vrq",
+   "score": 78,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 14.3%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 1412 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 200226,
+    "vol24_usd": 99907,
+    "dex": "pumpswap",
+    "age_hours": 7755.4,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 14.3,
+    "top10_pct": 27.5,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "2W2q1C6H75Yi2NYQ8kmAyKBb6p4nDwSfmdtW292xVJ2G",
+    "holders": [
+     {
+      "address": "7UMwJfbtgS1kbT7C2LjyTkGH6XWJs4vjN3nAH3utLSjj",
+      "pct": 14.26,
+      "insider": false
+     },
+     {
+      "address": "4Kmr8TZZB1ft5MVjUh35nDUC8CEroWGvBu4zpG6bu45d",
+      "pct": 3.83,
+      "insider": false
+     },
+     {
+      "address": "GeakRTFzdesHXQ4dFVfUTBPbj8ubwMuCak2ccReRTHFb",
+      "pct": 1.61,
+      "insider": false
+     },
+     {
+      "address": "3X5juegVhUagFDMY16YqMGJw7ebSxmsg66qAWk633kfQ",
+      "pct": 1.27,
+      "insider": false
+     },
+     {
+      "address": "FVFBFdb2JGrUbpaeZ8nisrgs6R6CbDkoGWoKcKMSZvz2",
+      "pct": 1.25,
+      "insider": false
+     },
+     {
+      "address": "738nwwNcnKuELMC89Hzv8AKCU7csdiMVizxuKsv2ZJMZ",
+      "pct": 1.15,
+      "insider": false
+     },
+     {
+      "address": "9DcRACPntqtMPUhRooemf8vrHzjWzX8ZPhUwHdPLa6iP",
+      "pct": 1.13,
+      "insider": false
+     },
+     {
+      "address": "6WAtRjvYBcGGjcGwtTtCQr7XgThJyCTiESXJDBWg2fv7",
+      "pct": 1.02,
+      "insider": false
+     },
+     {
+      "address": "TFb5uy973cGX1aZreJWXt96BAS8ASvSAi6B2ugFVFvJ",
+      "pct": 1.02,
+      "insider": false
+     },
+     {
+      "address": "3Eea88JDvsvuwsrN24fgMpoRyyu91RyAPELPhhgttVQZ",
+      "pct": 1.0,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "7UMwJfbtgS1kbT7C2LjyTkGH6XWJs4vjN3nAH3utLSjj",
+      "pct": 14.26,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "4Kmr8TZZB1ft5MVjUh35nDUC8CEroWGvBu4zpG6bu45d",
+      "pct": 3.83,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "GeakRTFzdesHXQ4dFVfUTBPbj8ubwMuCak2ccReRTHFb",
+      "pct": 1.61,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "8kxSR8BicndQnQiu7YXoD6seKyWrPq2Kfe3eg8CAwSAN"
+     },
+     {
+      "address": "3X5juegVhUagFDMY16YqMGJw7ebSxmsg66qAWk633kfQ",
+      "pct": 1.27,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ"
+     },
+     {
+      "address": "FVFBFdb2JGrUbpaeZ8nisrgs6R6CbDkoGWoKcKMSZvz2",
+      "pct": 1.25,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "738nwwNcnKuELMC89Hzv8AKCU7csdiMVizxuKsv2ZJMZ",
+      "pct": 1.15,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9DcRACPntqtMPUhRooemf8vrHzjWzX8ZPhUwHdPLa6iP",
+      "pct": 1.13,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "6WAtRjvYBcGGjcGwtTtCQr7XgThJyCTiESXJDBWg2fv7",
+      "pct": 1.02,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "2W2q1C6H75Yi2NYQ8kmAyKBb6p4nDwSfmdtW292xVJ2G",
+     "n_tx_total": 780,
+     "n_mints": 1,
+     "n_checked": 1,
+     "live": 1,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112"
+     ],
+     "first_tx_ts": 1798077466,
+     "last_tx_ts": 1798201026
+    }
+   },
+   "_file": "Punch_1798201530.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:24:49+00:00",
+   "chain": "solana",
+   "address": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+   "symbol": "baton",
+   "name": "baton",
+   "price_usd": "0.004124",
+   "fdv": 4118600,
+   "url": "https://dexscreener.com/solana/cb7zrgplhji3th7htxykeqbxvnjppetvckxuwakbuhxu",
+   "score": 90,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 47 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 343333,
+    "vol24_usd": 91133,
+    "dex": "pumpswap",
+    "age_hours": 2559.9,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 4.2,
+    "top10_pct": 19.7,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "CZqfz7EdR1bBz8Av6psui1P7Rq7tEQ6Wjos8NJMHCSdr",
+    "holders": [
+     {
+      "address": "65w5qCPq6nPMLSzn4ZCK3UYfgtVsXNdZAfUXaD6bT4ci",
+      "pct": 4.17,
+      "insider": false
+     },
+     {
+      "address": "CR2wd49zdgdstjNjxNgz6ddZ5Nr87nJHpsAwhZJLiL4j",
+      "pct": 3.04,
+      "insider": false
+     },
+     {
+      "address": "13ABSCwz3PeVjgbhNztjJKRtfoU2Vsp5KSpFRfAVpDn1",
+      "pct": 2.18,
+      "insider": false
+     },
+     {
+      "address": "6ioRBHZaRupeJDUzZhQoGbJDMWEicC6bfYAVgjv7J4SB",
+      "pct": 1.91,
+      "insider": false
+     },
+     {
+      "address": "DUrSZtwvCosW2kK86YzDk37UFnUFaxUg1rSTZ5USASkm",
+      "pct": 1.6,
+      "insider": false
+     },
+     {
+      "address": "Du791WkY3W4tqcFkSrgTBpepP4y6k15YoqQfbhj9suTc",
+      "pct": 1.51,
+      "insider": false
+     },
+     {
+      "address": "6CJUjptBZtmUM4em4MmZu75UtWCKw331x9SCpGfwsPaM",
+      "pct": 1.5,
+      "insider": false
+     },
+     {
+      "address": "E5YuDBiz9xQw8Z3JPEVzsJF6b47s5LwdN56DocFXgKwr",
+      "pct": 1.38,
+      "insider": false
+     },
+     {
+      "address": "4qBU1rPoN8TFpbJ5gftLEZcdKvvungT9dqwGRfgEcYja",
+      "pct": 1.23,
+      "insider": false
+     },
+     {
+      "address": "8y4Ee3aQmwWM3rmBMNkFKzc2Xcw2NZdUHWxfki2aV9Su",
+      "pct": 1.23,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "65w5qCPq6nPMLSzn4ZCK3UYfgtVsXNdZAfUXaD6bT4ci",
+      "pct": 4.17,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "CR2wd49zdgdstjNjxNgz6ddZ5Nr87nJHpsAwhZJLiL4j",
+      "pct": 3.04,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "13ABSCwz3PeVjgbhNztjJKRtfoU2Vsp5KSpFRfAVpDn1",
+      "pct": 2.18,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "6ioRBHZaRupeJDUzZhQoGbJDMWEicC6bfYAVgjv7J4SB",
+      "pct": 1.91,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "DUrSZtwvCosW2kK86YzDk37UFnUFaxUg1rSTZ5USASkm",
+      "pct": 1.6,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "9gPVCsv4h812P4Mzw1AdczJLPtYVgVkLfaQ9waA3W36L"
+     },
+     {
+      "address": "Du791WkY3W4tqcFkSrgTBpepP4y6k15YoqQfbhj9suTc",
+      "pct": 1.51,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "6CJUjptBZtmUM4em4MmZu75UtWCKw331x9SCpGfwsPaM",
+      "pct": 1.5,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "E5YuDBiz9xQw8Z3JPEVzsJF6b47s5LwdN56DocFXgKwr",
+      "pct": 1.38,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "CZqfz7EdR1bBz8Av6psui1P7Rq7tEQ6Wjos8NJMHCSdr",
+     "n_tx_total": 1000,
+     "n_mints": 1,
+     "n_checked": 1,
+     "live": 1,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+     ],
+     "first_tx_ts": 1798192430,
+     "last_tx_ts": 1798200469
+    }
+   },
+   "_file": "baton_1798201489.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:24:06+00:00",
+   "chain": "solana",
+   "address": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
+   "symbol": "67",
+   "name": "The Official 67 Coin",
+   "price_usd": "0.001328",
+   "fdv": 1327533,
+   "url": "https://dexscreener.com/solana/dmafl613xtipua3jfnyczavwt7xsiyf9cr3qmrmzqhb6",
+   "score": 90,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 164 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 226925,
+    "vol24_usd": 113256,
+    "dex": "pumpswap",
+    "age_hours": 11090.9,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 8.6,
+    "top10_pct": 24.6,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "3pbJPnxQZpQvTrfjt9a7hbDnfeiaXMHocpJgoaRvRP7U",
+    "holders": [
+     {
+      "address": "43NenkYcsytVSQJpJ2MhuSw4k5F9ndvjR6yXb2YXhj3a",
+      "pct": 8.61,
+      "insider": false
+     },
+     {
+      "address": "upuvFc6K5CfvFXgEPqQGvwE3xFm23wFFFKxz4fEZoFj",
+      "pct": 2.12,
+      "insider": false
+     },
+     {
+      "address": "DtCGZF7axyN1mXaxXETWAHoQNk1K65hvU2Tp6djvnqDb",
+      "pct": 2.01,
+      "insider": false
+     },
+     {
+      "address": "DqrarqqxPAZhQmbNb5N9YKkgGpneCoP2JZjfJEpsJ4Hi",
+      "pct": 2.0,
+      "insider": false
+     },
+     {
+      "address": "FScQYT8ZiD23DXbSUMDPe3EJPXLi1crMu4XMf8F2D8zm",
+      "pct": 1.91,
+      "insider": false
+     },
+     {
+      "address": "Eo5hESb5qP8tmAzUYEzHC9R1kUR4soQcVXWqB5LjvhcE",
+      "pct": 1.78,
+      "insider": false
+     },
+     {
+      "address": "3y2bSdEs9xENkhoJJ46iGBrFcwCopL6CMircbPYeDtcB",
+      "pct": 1.69,
+      "insider": false
+     },
+     {
+      "address": "Bb5t7n8UpLWviSrbsdp9dsrph1wqbBeE2vu8HvngyGfa",
+      "pct": 1.51,
+      "insider": false
+     },
+     {
+      "address": "CTsKkbT9p12vnCv8SoN9THxzibUvYABG3XvjeTZYHWt7",
+      "pct": 1.51,
+      "insider": false
+     },
+     {
+      "address": "2pMD58j7rHZd9aQoik1dUgoT5NibArwtztjgiugsxHXU",
+      "pct": 1.43,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "43NenkYcsytVSQJpJ2MhuSw4k5F9ndvjR6yXb2YXhj3a",
+      "pct": 8.61,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "DoboLsfYFqhiC7SrcdJ7Fogp7axnnf6spRpa21LBQT9Z"
+     },
+     {
+      "address": "upuvFc6K5CfvFXgEPqQGvwE3xFm23wFFFKxz4fEZoFj",
+      "pct": 2.12,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "DtCGZF7axyN1mXaxXETWAHoQNk1K65hvU2Tp6djvnqDb",
+      "pct": 2.01,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "DqrarqqxPAZhQmbNb5N9YKkgGpneCoP2JZjfJEpsJ4Hi",
+      "pct": 2.0,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "FC8Ssvnh3enKeotZ2Ljc9Vcah6mTD9vs19bqJF2xxoFs"
+     },
+     {
+      "address": "FScQYT8ZiD23DXbSUMDPe3EJPXLi1crMu4XMf8F2D8zm",
+      "pct": 1.91,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "Eo5hESb5qP8tmAzUYEzHC9R1kUR4soQcVXWqB5LjvhcE",
+      "pct": 1.78,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "3y2bSdEs9xENkhoJJ46iGBrFcwCopL6CMircbPYeDtcB",
+      "pct": 1.69,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "Bb5t7n8UpLWviSrbsdp9dsrph1wqbBeE2vu8HvngyGfa",
+      "pct": 1.51,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "3pbJPnxQZpQvTrfjt9a7hbDnfeiaXMHocpJgoaRvRP7U",
+     "n_tx_total": 1,
+     "n_mints": 1,
+     "n_checked": 1,
+     "live": 1,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112"
+     ],
+     "first_tx_ts": 1798127178,
+     "last_tx_ts": 1798127178
+    }
+   },
+   "_file": "67_1798201446.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:23:21+00:00",
+   "chain": "solana",
+   "address": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
+   "symbol": "CHILLGUY",
+   "name": "Just a chill guy",
+   "price_usd": "0.007347",
+   "fdv": 7347161,
+   "url": "https://dexscreener.com/solana/93tjgwff5ac5thymi8c4wejvvqq4tumemuyw1leyz7bu",
+   "score": 48,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 13.1%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 51.3% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "Serial deployer: 20/22 of this dev's launches are corpses (91% rug rate)",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 1373 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 875606,
+    "vol24_usd": 104328,
+    "dex": "raydium",
+    "age_hours": 18472.2,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 13.1,
+    "top10_pct": 51.3,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM",
+    "holders": [
+     {
+      "address": "XdFkjmEfeqS6qBn9EoTBcAYzcpnFWQRTHTKSisRNXip",
+      "pct": 13.07,
+      "insider": false
+     },
+     {
+      "address": "ETajbaBjrTJiCkSBwVCpmSu1cLPtanP56SrHsZWq1P5X",
+      "pct": 6.55,
+      "insider": false
+     },
+     {
+      "address": "EVpNV9dMU9K9adWLfLG77cbFvbuKue9cGyuAicawX3jU",
+      "pct": 6.19,
+      "insider": false
+     },
+     {
+      "address": "9hAGakxBPaDcn2XAfEhkPoBbR3Nh5Mb4k49HpEQowBPc",
+      "pct": 5.95,
+      "insider": false
+     },
+     {
+      "address": "2csQaE1hma2vKBJD8xFJ3r1q5wCgwq6VGGJycj6kuV65",
+      "pct": 5.17,
+      "insider": false
+     },
+     {
+      "address": "98YsAcdjCNxBwjGDtX7yERz75m3FCa8WRwRAPcrZ9fno",
+      "pct": 3.21,
+      "insider": false
+     },
+     {
+      "address": "FiuagpQs8pJBUeHTKmSSssgddNhsdeEnbnNpY3NEZeGJ",
+      "pct": 3.2,
+      "insider": false
+     },
+     {
+      "address": "79FCfzNLFrswEt8GYfeCDH7peJdEqTKaVCMaU69M9jL3",
+      "pct": 2.78,
+      "insider": false
+     },
+     {
+      "address": "2Za8fu8fJRXMgCK16mYPeTEhYQQSsAkBLv47d9XjHn3q",
+      "pct": 2.75,
+      "insider": false
+     },
+     {
+      "address": "DnnSdHKHWRVnjX7t1Bnuohgc6EHkK7Fhnkj7oovumtoZ",
+      "pct": 2.4,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "XdFkjmEfeqS6qBn9EoTBcAYzcpnFWQRTHTKSisRNXip",
+      "pct": 13.07,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "ETajbaBjrTJiCkSBwVCpmSu1cLPtanP56SrHsZWq1P5X",
+      "pct": 6.55,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "EVpNV9dMU9K9adWLfLG77cbFvbuKue9cGyuAicawX3jU",
+      "pct": 6.19,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9hAGakxBPaDcn2XAfEhkPoBbR3Nh5Mb4k49HpEQowBPc",
+      "pct": 5.95,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "2csQaE1hma2vKBJD8xFJ3r1q5wCgwq6VGGJycj6kuV65",
+      "pct": 5.17,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "98YsAcdjCNxBwjGDtX7yERz75m3FCa8WRwRAPcrZ9fno",
+      "pct": 3.21,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "FiuagpQs8pJBUeHTKmSSssgddNhsdeEnbnNpY3NEZeGJ",
+      "pct": 3.2,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "79FCfzNLFrswEt8GYfeCDH7peJdEqTKaVCMaU69M9jL3",
+      "pct": 2.78,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM",
+     "n_tx_total": 1000,
+     "n_mints": 22,
+     "n_checked": 22,
+     "live": 2,
+     "dead": 20,
+     "zombie": 0,
+     "dead_rate": 0.91,
+     "serial": true,
+     "mints": [
+      "3DUb6AELC8m7vFdMu73mAX11rWQZbFs1qXT2eEnjpump",
+      "So11111111111111111111111111111111111111112",
+      "2P4Rxp8KFE6vFjJkQNZt1e664zybU6WCPiw88hMZpump",
+      "FvvWSSm8bcAjbZZ1Hq1iWhhoahsosi2xaJVZy7gBu7iC",
+      "7VRNzqJHyifspUTfk4KMAjXrEdPbZuCcVdevdDtvkWoi",
+      "FjkX4fqjdkUduV7kgCgPMCdd7DRXUjqwEXifmDKU927q",
+      "9Ax5kzePj8tZGivDQ4pKGjPNtGZ5rB15CgwawsDKde2w",
+      "Bd3fKYa1AP9oZdYp3jHSHZ1ujeVBo7smj8sG5m9P7qov",
+      "8RY5ZvPFUE3BqfHXdx9pjnEHRejjqy96zV8tHBbQB62Y",
+      "6Mrg8AZ1ETRDjJ4vzMwbihbrz8ZhctPk8dYBoFgHajXB",
+      "5ZssYdKoFTjhtiSDoUDyF7VjRGMr7pwvHokgcbEmpump",
+      "2RmvSJwhYuxguBdm3hFdAaa39mSTWmQ1TgY2oMLv2PSB",
+      "XQV1m9iAg24DQhvP3tUBtqNvqJbpG5XAyzZ7iovfxvt",
+      "8uB5S5KNZEQBz8aFr2a3EbEaSqAzHdPTaCZ1DefJRwek",
+      "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "Cn8P1eU5AZBTYrXVqWVF3pztxHRMbPGq6hVr1q6mrxiB",
+      "EARt3e3ZyuUcTcSGXGbdqGnrJExJtQztkmEPeaPz99fR",
+      "QbpWMWrEB3RfLXwxTn6fPqS4G2Tx5mtFW1JWaBf5nu3",
+      "6Cs4YzVeYMcXHDACSJh8heN8ArLiBLhPBcav5iP6m2rP",
+      "BUNTTfCc6k2viLoSgZd5NoVrX38A1p9cV5QfdWav8BcB",
+      "EXheRaNXGzQqs2PC2DZJa4J6ZPAz3o7m4hWaCTiJPyqr",
+      "7oSbtvo1QsoFLAPANesLHYQydrjMRJmwTQRPD5anpump"
+     ],
+     "first_tx_ts": 1798198931,
+     "last_tx_ts": 1798200755
+    }
+   },
+   "_file": "CHILLGUY_1798201401.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:23:11+00:00",
+   "chain": "solana",
+   "address": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+   "symbol": "Pnut ",
+   "name": "Peanut the Squirrel ",
+   "price_usd": "0.005394",
+   "fdv": 5393771,
+   "url": "https://dexscreener.com/solana/4azrpnefcj7iw28rju5auyeqhycvdcnm8cswyl51ay9i",
+   "score": 54,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 13.0%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 77.7% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "Serial deployer: 20/22 of this dev's launches are corpses (91% rug rate)",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 7187 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 877725,
+    "vol24_usd": 128996,
+    "dex": "raydium",
+    "age_hours": 18837.3,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 13.0,
+    "top10_pct": 77.7,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM",
+    "holders": [
+     {
+      "address": "7rNc1ESdnBdHdQKiqQ4nqY1rjgTkARmGxXWYDzAtUkpj",
+      "pct": 13.03,
+      "insider": false
+     },
+     {
+      "address": "yGmK77zR2N8MWC1Uu72XfY3Sa9zT19TJd7fj83wWWYx",
+      "pct": 12.63,
+      "insider": false
+     },
+     {
+      "address": "qxHSeGwUczoAHfxXh6CVate2PKF3kU7ouYYQ247zYMT",
+      "pct": 12.14,
+      "insider": false
+     },
+     {
+      "address": "2zxMeSRkYa462Zo7v5K7kFKtvpRC4MpvuC1HwA88sCR3",
+      "pct": 8.13,
+      "insider": false
+     },
+     {
+      "address": "DigY8TkbWGyvbopyGvgB8UZ3KfhG6qfcgpqtkz4fqNox",
+      "pct": 7.69,
+      "insider": false
+     },
+     {
+      "address": "AUdV1juSzw9GkAJYpJp3b2LgCWYo5nYHLDNvFDTbVbcz",
+      "pct": 7.01,
+      "insider": false
+     },
+     {
+      "address": "4WiCBcbi1rrH7zqPg3srx2i1uhZKcmBdYHKSkr12Dwe5",
+      "pct": 6.86,
+      "insider": false
+     },
+     {
+      "address": "BTCWMjgW7vWwEBXwf6RYNVXaFzNFwbTLwczhZRSxEo8G",
+      "pct": 4.68,
+      "insider": false
+     },
+     {
+      "address": "4yCGCrdrZsD3Q7hYL9jP2C7KFP74kSaPDAQcQpvtnAdX",
+      "pct": 3.64,
+      "insider": false
+     },
+     {
+      "address": "Ck8WEgWisBbzW7Y99qhDrYuPydNqvLonQTwthU25Sxro",
+      "pct": 1.87,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "7rNc1ESdnBdHdQKiqQ4nqY1rjgTkARmGxXWYDzAtUkpj",
+      "pct": 13.03,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "FixDET3jRBMjT9M69Wim8iRpMQiJHkSSfD7wivStuuph"
+     },
+     {
+      "address": "yGmK77zR2N8MWC1Uu72XfY3Sa9zT19TJd7fj83wWWYx",
+      "pct": 12.63,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "HAPfR22T6ddcmxjFEeYa9e38B4R7g5vemCs6YXqvYieE"
+     },
+     {
+      "address": "qxHSeGwUczoAHfxXh6CVate2PKF3kU7ouYYQ247zYMT",
+      "pct": 12.14,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "4g5nL4DjjScMZKwWwHsdM75vNgtsuuhP1fij4Pr3Tvmi"
+     },
+     {
+      "address": "2zxMeSRkYa462Zo7v5K7kFKtvpRC4MpvuC1HwA88sCR3",
+      "pct": 8.13,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "DigY8TkbWGyvbopyGvgB8UZ3KfhG6qfcgpqtkz4fqNox",
+      "pct": 7.69,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "8wM44Ryv9DFCSfkgUnPEPgnsc53arT4cnmXL6LnnC4UW"
+     },
+     {
+      "address": "AUdV1juSzw9GkAJYpJp3b2LgCWYo5nYHLDNvFDTbVbcz",
+      "pct": 7.01,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "4WiCBcbi1rrH7zqPg3srx2i1uhZKcmBdYHKSkr12Dwe5",
+      "pct": 6.86,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "8DfHuYFv7VQ6wgcGtVDN2vtFn5ezF52hHNtPWYcqm8hU"
+     },
+     {
+      "address": "BTCWMjgW7vWwEBXwf6RYNVXaFzNFwbTLwczhZRSxEo8G",
+      "pct": 4.68,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "APhyMCpYjQ9RdEBn8cs4ifyBXjxAS5JtM3wYpWMJjsY5"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM",
+     "n_tx_total": 1000,
+     "n_mints": 22,
+     "n_checked": 22,
+     "live": 2,
+     "dead": 20,
+     "zombie": 0,
+     "dead_rate": 0.91,
+     "serial": true,
+     "mints": [
+      "3DUb6AELC8m7vFdMu73mAX11rWQZbFs1qXT2eEnjpump",
+      "So11111111111111111111111111111111111111112",
+      "2P4Rxp8KFE6vFjJkQNZt1e664zybU6WCPiw88hMZpump",
+      "FvvWSSm8bcAjbZZ1Hq1iWhhoahsosi2xaJVZy7gBu7iC",
+      "7VRNzqJHyifspUTfk4KMAjXrEdPbZuCcVdevdDtvkWoi",
+      "FjkX4fqjdkUduV7kgCgPMCdd7DRXUjqwEXifmDKU927q",
+      "9Ax5kzePj8tZGivDQ4pKGjPNtGZ5rB15CgwawsDKde2w",
+      "Bd3fKYa1AP9oZdYp3jHSHZ1ujeVBo7smj8sG5m9P7qov",
+      "8RY5ZvPFUE3BqfHXdx9pjnEHRejjqy96zV8tHBbQB62Y",
+      "6Mrg8AZ1ETRDjJ4vzMwbihbrz8ZhctPk8dYBoFgHajXB",
+      "5ZssYdKoFTjhtiSDoUDyF7VjRGMr7pwvHokgcbEmpump",
+      "2RmvSJwhYuxguBdm3hFdAaa39mSTWmQ1TgY2oMLv2PSB",
+      "XQV1m9iAg24DQhvP3tUBtqNvqJbpG5XAyzZ7iovfxvt",
+      "8uB5S5KNZEQBz8aFr2a3EbEaSqAzHdPTaCZ1DefJRwek",
+      "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "Cn8P1eU5AZBTYrXVqWVF3pztxHRMbPGq6hVr1q6mrxiB",
+      "EARt3e3ZyuUcTcSGXGbdqGnrJExJtQztkmEPeaPz99fR",
+      "QbpWMWrEB3RfLXwxTn6fPqS4G2Tx5mtFW1JWaBf5nu3",
+      "6Cs4YzVeYMcXHDACSJh8heN8ArLiBLhPBcav5iP6m2rP",
+      "BUNTTfCc6k2viLoSgZd5NoVrX38A1p9cV5QfdWav8BcB",
+      "EXheRaNXGzQqs2PC2DZJa4J6ZPAz3o7m4hWaCTiJPyqr",
+      "7oSbtvo1QsoFLAPANesLHYQydrjMRJmwTQRPD5anpump"
+     ],
+     "first_tx_ts": 1798198931,
+     "last_tx_ts": 1798200755
+    }
+   },
+   "_file": "Pnut_1798201391.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:23:00+00:00",
+   "chain": "solana",
+   "address": "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt",
+   "symbol": "ANTFUN",
+   "name": "AntFun BlockChain",
+   "price_usd": "0.004795",
+   "fdv": 47956929,
+   "url": "https://dexscreener.com/solana/54vp27ulaw4wnlo5n7r4fcc6zlamoqc28xbarjss4euj",
+   "score": 58,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 25.4% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 63.2% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 140295 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 7426565,
+    "vol24_usd": 123365,
+    "dex": "meteora",
+    "age_hours": 4037.6,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 25.4,
+    "top10_pct": 63.2,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "8eTKp33egFWf7ScxymyK7yfV5UE3HF2NzDKjiBHGRH2K",
+    "holders": [
+     {
+      "address": "C17XSh7TEqhieCyHspntpvxHDR9JySWofzZzxanAGDPQ",
+      "pct": 25.45,
+      "insider": false
+     },
+     {
+      "address": "2zz3Z2Yc29Qhen8CkseaGYG6iSmWvGmWpBYkmiMCZ2a5",
+      "pct": 15.92,
+      "insider": false
+     },
+     {
+      "address": "GS5Cjmp2WnifFHo6ckJmT2P5pQHXxDTHxN3HTGmJyQhW",
+      "pct": 9.63,
+      "insider": false
+     },
+     {
+      "address": "GuDNzj1wrbYjg1QNESXrwdvqgBobk2TsD1QAkQUfokWR",
+      "pct": 3.43,
+      "insider": false
+     },
+     {
+      "address": "vDrnn12pa8vp596kBPwycKxnskt2F2oUXSTKNzL3eB8",
+      "pct": 2.15,
+      "insider": false
+     },
+     {
+      "address": "7rJoKTaWZQi3FC4zkcMZFcG6yF1ZoiCeQm4Mxat1GmDS",
+      "pct": 1.65,
+      "insider": false
+     },
+     {
+      "address": "GUawg8DGwpQSNxYJ2mKoYCrbdCV9F8YcxPn9FfmUwJc",
+      "pct": 1.48,
+      "insider": false
+     },
+     {
+      "address": "5tDL4gKddda3imnCDxkZyRixvuPKTUJfpDL6DU51g65s",
+      "pct": 1.23,
+      "insider": false
+     },
+     {
+      "address": "DgWjwP4FccQijHLpLVwsjBueJvCUg4zHYxZBzddP2YNf",
+      "pct": 1.13,
+      "insider": false
+     },
+     {
+      "address": "DyeNnVWQBU5eeiPQXgtw3KFmzxWDgcZ3SnHeo4fxj5td",
+      "pct": 1.13,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "C17XSh7TEqhieCyHspntpvxHDR9JySWofzZzxanAGDPQ",
+      "pct": 25.45,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "26uek2yzpCqwyA4QbEYeZ8Zh6hypinVQaExeZ9cm6adY"
+     },
+     {
+      "address": "2zz3Z2Yc29Qhen8CkseaGYG6iSmWvGmWpBYkmiMCZ2a5",
+      "pct": 15.92,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "GS5Cjmp2WnifFHo6ckJmT2P5pQHXxDTHxN3HTGmJyQhW",
+      "pct": 9.63,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "9XQLDx1MV5Ssv48DfFfBwFErh8ds6jfXfHZBJKj1FqXY"
+     },
+     {
+      "address": "GuDNzj1wrbYjg1QNESXrwdvqgBobk2TsD1QAkQUfokWR",
+      "pct": 3.43,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "6CN4o6zgi7LWJwcvFk68jTYYBNPwJFFLjKf3zV6HtTtN"
+     },
+     {
+      "address": "vDrnn12pa8vp596kBPwycKxnskt2F2oUXSTKNzL3eB8",
+      "pct": 2.15,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "7rJoKTaWZQi3FC4zkcMZFcG6yF1ZoiCeQm4Mxat1GmDS",
+      "pct": 1.65,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "GUawg8DGwpQSNxYJ2mKoYCrbdCV9F8YcxPn9FfmUwJc",
+      "pct": 1.48,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "Ah6jZ3omotuxsifgK3vWkww7BnCStTm9s5xJJuVt9WgH"
+     },
+     {
+      "address": "5tDL4gKddda3imnCDxkZyRixvuPKTUJfpDL6DU51g65s",
+      "pct": 1.23,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "n_tx": 0,
+     "mints": [],
+     "error": "creator wallet has no history"
+    }
+   },
+   "_file": "ANTFUN_1798201380.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:22:49+00:00",
+   "chain": "solana",
+   "address": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+   "symbol": "PINO",
+   "name": "Pino",
+   "price_usd": "0.001539",
+   "fdv": 1422566,
+   "url": "https://dexscreener.com/solana/bhkyty1uddxswakhkefn8zwnqzjfqrmc672d2uw874dd",
+   "score": 90,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 13 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 102130,
+    "vol24_usd": 111698,
+    "dex": "pumpswap",
+    "age_hours": 2080.3,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 5.4,
+    "top10_pct": 25.6,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "2ptU2tfNCkF3Q3P9ukTVVf841NBGzmYaqsUzmnjN2Vmw",
+    "holders": [
+     {
+      "address": "FfayUPUnVuvRbKv6aA5yMWJ3y39xmAj4dNQvwpovnZci",
+      "pct": 5.41,
+      "insider": false
+     },
+     {
+      "address": "9bEcv37yaoa8wmsbmjD3a2cydLi88RisjZcSVMrFycza",
+      "pct": 3.63,
+      "insider": false
+     },
+     {
+      "address": "CQ4zNMZvuaQBzg4sxpJeGyf7t3ubTB1CPf13y2vywjDK",
+      "pct": 2.29,
+      "insider": false
+     },
+     {
+      "address": "ce31pP4kLXx3VEHDTmLiNpbgvyLM6GomsBn4Nn9bSw7",
+      "pct": 2.25,
+      "insider": false
+     },
+     {
+      "address": "9RKyNvGVM3pRGEZCrUoEW52zsyruVEb5MJJvzTBSKARo",
+      "pct": 2.15,
+      "insider": false
+     },
+     {
+      "address": "DHDxmYoVbxVrsT8PJo7jHo8BbEmeYfd7S2NYQd8zYXuX",
+      "pct": 2.07,
+      "insider": false
+     },
+     {
+      "address": "EYARFCRdQoztx63Q1mMfgFybZoDzTMyzVWQK22REoVUA",
+      "pct": 1.97,
+      "insider": false
+     },
+     {
+      "address": "88eG72MnpyTgaaiLpYLGJNeKyqkc5fd15ABmWBguZCAe",
+      "pct": 1.96,
+      "insider": false
+     },
+     {
+      "address": "8atHYnrPaMSGZTtqGzmxsgW8HRFcjQKbmy8bgnM1kTBn",
+      "pct": 1.96,
+      "insider": false
+     },
+     {
+      "address": "8LVJUHAa9dKCKMimDjQazzhd9NWAYvdokLPyUsLFRcrr",
+      "pct": 1.86,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "FfayUPUnVuvRbKv6aA5yMWJ3y39xmAj4dNQvwpovnZci",
+      "pct": 5.41,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9bEcv37yaoa8wmsbmjD3a2cydLi88RisjZcSVMrFycza",
+      "pct": 3.63,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "CQ4zNMZvuaQBzg4sxpJeGyf7t3ubTB1CPf13y2vywjDK",
+      "pct": 2.29,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "ce31pP4kLXx3VEHDTmLiNpbgvyLM6GomsBn4Nn9bSw7",
+      "pct": 2.25,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "9RKyNvGVM3pRGEZCrUoEW52zsyruVEb5MJJvzTBSKARo",
+      "pct": 2.15,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "DHDxmYoVbxVrsT8PJo7jHo8BbEmeYfd7S2NYQd8zYXuX",
+      "pct": 2.07,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "EYARFCRdQoztx63Q1mMfgFybZoDzTMyzVWQK22REoVUA",
+      "pct": 1.97,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "88eG72MnpyTgaaiLpYLGJNeKyqkc5fd15ABmWBguZCAe",
+      "pct": 1.96,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "2ptU2tfNCkF3Q3P9ukTVVf841NBGzmYaqsUzmnjN2Vmw",
+     "n_tx_total": 8,
+     "n_mints": 2,
+     "n_checked": 2,
+     "live": 2,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112",
+      "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+     ],
+     "first_tx_ts": 1798098381,
+     "last_tx_ts": 1798150061
+    }
+   },
+   "_file": "PINO_1798201369.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:22:36+00:00",
+   "chain": "solana",
+   "address": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
+   "symbol": "Buttcoin",
+   "name": "Buttcoin",
+   "price_usd": "0.006451",
+   "fdv": 6449340,
+   "url": "https://dexscreener.com/solana/ffcygssgwhfora9rxxka48p8yfoz8tsw85jpo3cqhdys",
+   "score": 84,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 5 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 508012,
+    "vol24_usd": 124166,
+    "dex": "pumpswap",
+    "age_hours": 8398.8,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 3.9,
+    "top10_pct": 17.4,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "E7Jx48kCYg5QieGB741fKW117Pj6jyYsmQtDvt5RUL4T",
+    "holders": [
+     {
+      "address": "E2FpVwec153waKKZBUhDKqJCtEZP7eTYD7pd7b4XuoBB",
+      "pct": 3.94,
+      "insider": false
+     },
+     {
+      "address": "BeyKL4j8ftPMD577poGkY28h9zNYDyJHqDSnfGWWSZyK",
+      "pct": 2.21,
+      "insider": false
+     },
+     {
+      "address": "Hfos4b3AfeXMy3PJB6VKsNRXLiHi2pj7aSEw7DuaxDpy",
+      "pct": 2.06,
+      "insider": false
+     },
+     {
+      "address": "FRj5LMF7t8JuQXgwYK1bN1J36NeuRWhdVTcFprydmTVL",
+      "pct": 1.5,
+      "insider": false
+     },
+     {
+      "address": "9WQp1v6oXotxZQXAjCdnRnZuFsmxH4sKtmmyF39SyfgT",
+      "pct": 1.44,
+      "insider": false
+     },
+     {
+      "address": "95MF7rby3iW6KGMuaU6WmwUx8sKqHazoZL5Jzg2mgzQk",
+      "pct": 1.39,
+      "insider": false
+     },
+     {
+      "address": "8AT8K9KwkSUv9SpeZfsrrQA5ssY8ryXJj9wHXnhn7oE7",
+      "pct": 1.37,
+      "insider": false
+     },
+     {
+      "address": "2u6MogddnVNRpPrCBP73QoPguokpdhAzYxc125TdaC3G",
+      "pct": 1.17,
+      "insider": false
+     },
+     {
+      "address": "HgRzC2Xf16x3w9x8Vj3nsmRrFi4isqCtVy1249EUVLkA",
+      "pct": 1.17,
+      "insider": false
+     },
+     {
+      "address": "6DPNGC7HAoPffrbug6TcoymjF6QJr92TeadazqTLhEHn",
+      "pct": 1.09,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "E2FpVwec153waKKZBUhDKqJCtEZP7eTYD7pd7b4XuoBB",
+      "pct": 3.94,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "BeyKL4j8ftPMD577poGkY28h9zNYDyJHqDSnfGWWSZyK",
+      "pct": 2.21,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "Hfos4b3AfeXMy3PJB6VKsNRXLiHi2pj7aSEw7DuaxDpy",
+      "pct": 2.06,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "FRj5LMF7t8JuQXgwYK1bN1J36NeuRWhdVTcFprydmTVL",
+      "pct": 1.5,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9WQp1v6oXotxZQXAjCdnRnZuFsmxH4sKtmmyF39SyfgT",
+      "pct": 1.44,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "95MF7rby3iW6KGMuaU6WmwUx8sKqHazoZL5Jzg2mgzQk",
+      "pct": 1.39,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "8AT8K9KwkSUv9SpeZfsrrQA5ssY8ryXJj9wHXnhn7oE7",
+      "pct": 1.37,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2u6MogddnVNRpPrCBP73QoPguokpdhAzYxc125TdaC3G",
+      "pct": 1.17,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "E7Jx48kCYg5QieGB741fKW117Pj6jyYsmQtDvt5RUL4T",
+     "n_tx_total": 1,
+     "n_mints": 1,
+     "n_checked": 1,
+     "live": 1,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112"
+     ],
+     "first_tx_ts": 1798159759,
+     "last_tx_ts": 1798159759
+    }
+   },
+   "_file": "Buttcoin_1798201356.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:22:25+00:00",
+   "chain": "solana",
+   "address": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+   "symbol": "three",
+   "name": "three.ws",
+   "price_usd": "0.0007002",
+   "fdv": 699981,
+   "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+   "score": 78,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 10.5%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 2635 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 147696,
+    "vol24_usd": 134661,
+    "dex": "pumpswap",
+    "age_hours": 5765.2,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 10.5,
+    "top10_pct": 22.5,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "9wgvwps9qK5jNniC5RJdrYCfaV3CLKTnxYVqBjXwegEV",
+    "holders": [
+     {
+      "address": "5jeRNm8Rx8CrbhbiyNWE4wStfrtfrVpXU76cK9jovyGd",
+      "pct": 10.54,
+      "insider": false
+     },
+     {
+      "address": "3M7LAARZLuRj6AcHBpkycT9sN46DMou4GCTeuqwdjz9q",
+      "pct": 1.59,
+      "insider": false
+     },
+     {
+      "address": "DyLSx31y9borkbXFM2PBmYMbyHZuh9C2aSLj3BgnQNx8",
+      "pct": 1.42,
+      "insider": false
+     },
+     {
+      "address": "2jMuCckAFvdE6T7SKy48NdZSn4RrDBdaigWzrQwMNU3p",
+      "pct": 1.41,
+      "insider": false
+     },
+     {
+      "address": "z6fYeCwu3vKFgHFJdmu7YhZaVsP7uB7QjwwdiVwouAw",
+      "pct": 1.4,
+      "insider": false
+     },
+     {
+      "address": "2R6a33AixjP6U8PmXDJC3YXu8ZWY5BTBqEWLyZkKiU96",
+      "pct": 1.38,
+      "insider": false
+     },
+     {
+      "address": "9VAq8rDwF1UCCjsnvhYBa2QotZRi64CYoHr4Z5mNhVjq",
+      "pct": 1.37,
+      "insider": false
+     },
+     {
+      "address": "9pduxKYf3iiaYEBHJgX779xhTXf6mvqX2YC4enMMngfJ",
+      "pct": 1.12,
+      "insider": false
+     },
+     {
+      "address": "CVzX7rtap3Pt1m6yp8y3X4A2Y7NH1HN7LvJiUxbBEkQ8",
+      "pct": 1.11,
+      "insider": false
+     },
+     {
+      "address": "AJsPBbd1EUsuYYoXDDQR3fWbqGqBu9aFJjtK9RZ24vR",
+      "pct": 1.11,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "5jeRNm8Rx8CrbhbiyNWE4wStfrtfrVpXU76cK9jovyGd",
+      "pct": 10.54,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "GEiacAR3dFwsvmQdtDPDGEaoFZ6a3Uok3agb6uH42WjR"
+     },
+     {
+      "address": "3M7LAARZLuRj6AcHBpkycT9sN46DMou4GCTeuqwdjz9q",
+      "pct": 1.59,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "DyLSx31y9borkbXFM2PBmYMbyHZuh9C2aSLj3BgnQNx8",
+      "pct": 1.42,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "64XXzT7MN3QkSKc3XTmU3cJShziMd5tDRo2izZUvsx8w"
+     },
+     {
+      "address": "2jMuCckAFvdE6T7SKy48NdZSn4RrDBdaigWzrQwMNU3p",
+      "pct": 1.41,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "z6fYeCwu3vKFgHFJdmu7YhZaVsP7uB7QjwwdiVwouAw",
+      "pct": 1.4,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2R6a33AixjP6U8PmXDJC3YXu8ZWY5BTBqEWLyZkKiU96",
+      "pct": 1.38,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "3sdf2D8HqYBknZXnozdAr3GVJCewh2oSdK91iZwXxgxU"
+     },
+     {
+      "address": "9VAq8rDwF1UCCjsnvhYBa2QotZRi64CYoHr4Z5mNhVjq",
+      "pct": 1.37,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9pduxKYf3iiaYEBHJgX779xhTXf6mvqX2YC4enMMngfJ",
+      "pct": 1.12,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "7JCe3GHwkEr3feHgtLXnmuJ1yB3A7coSeyynxTBgdG8k"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "n_tx": 0,
+     "mints": [],
+     "error": "creator wallet has no history"
+    }
+   },
+   "_file": "three_1798201345.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:22:16+00:00",
+   "chain": "solana",
+   "address": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "symbol": "VINE",
+   "name": "Vine Coin",
+   "price_usd": "0.007340",
+   "fdv": 7340622,
+   "url": "https://dexscreener.com/solana/58fzjmbx5patnfjpqwwsqkvfprkptkbb5r2vcw4qq3z9",
+   "score": 67,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 10.6%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 869 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 41.3%",
+     "pts": 6
+    },
+    {
+     "sev": "MED",
+     "text": "Creator holds 5.0%",
+     "pts": 5
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 1238668,
+    "vol24_usd": 129910,
+    "dex": "raydium",
+    "age_hours": 16836.0,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 5.0,
+    "launchpad": null,
+    "top1_pct": 10.6,
+    "top10_pct": 41.3,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "DY1dDr3m63AJnVuyHzWVQUQPmC3u1pdHi1tQ5KUstdG7",
+    "holders": [
+     {
+      "address": "43PyQ5EEv45Z8s7KECsD6w1peA8svzKYWH2VeNpByUdr",
+      "pct": 10.59,
+      "insider": false
+     },
+     {
+      "address": "4JnEAJb3yVTi1PNWf3jPsX9Brrrkk8RFUGH5jVzHGE8M",
+      "pct": 8.43,
+      "insider": false
+     },
+     {
+      "address": "4BSUFKNxCEHEHxQvre84xqFfUUjmB4z33LCzKJCNtgFT",
+      "pct": 4.96,
+      "insider": false
+     },
+     {
+      "address": "7ETPyqoA7r865gMatHyG3noCWUg8KWe38H188pE3eoim",
+      "pct": 4.78,
+      "insider": false
+     },
+     {
+      "address": "4kuFdbF2DsKcPwgSpJRJQ3K3uMitcHbKhNWpVQNKMGcv",
+      "pct": 3.19,
+      "insider": false
+     },
+     {
+      "address": "9YFzhzfNyGrQwQRarxw7FWGjyMmAcAnMFdRj3cY1zBkF",
+      "pct": 2.5,
+      "insider": false
+     },
+     {
+      "address": "2492VDckB2XiVYopHaCvXpbqZ5x1Goz69wcVJY7xt389",
+      "pct": 2.17,
+      "insider": false
+     },
+     {
+      "address": "HFHmZaJDA265Eokzt7WLcbXKqFDANhvNS5RF8TQi8DHa",
+      "pct": 1.62,
+      "insider": false
+     },
+     {
+      "address": "DKfCuCpSgSvHzLNqwFkoRAodq6VBbu4Kej1FdxKPYF3",
+      "pct": 1.55,
+      "insider": false
+     },
+     {
+      "address": "9LPnEZd27jVXeFJ1npcYt6jNwZ5DERhTJu21hbJQc4oh",
+      "pct": 1.49,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "43PyQ5EEv45Z8s7KECsD6w1peA8svzKYWH2VeNpByUdr",
+      "pct": 10.59,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "C68a6RCGLiPskbPYtAcsCjhG8tfTWYcoB4JjCrXFdqyo"
+     },
+     {
+      "address": "4JnEAJb3yVTi1PNWf3jPsX9Brrrkk8RFUGH5jVzHGE8M",
+      "pct": 8.43,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "HYe4vSaEGqQKnDrxWDrk3o5H2gznv7qtij5G6NNG8WHd"
+     },
+     {
+      "address": "4BSUFKNxCEHEHxQvre84xqFfUUjmB4z33LCzKJCNtgFT",
+      "pct": 4.96,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "7ETPyqoA7r865gMatHyG3noCWUg8KWe38H188pE3eoim",
+      "pct": 4.78,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "APhyMCpYjQ9RdEBn8cs4ifyBXjxAS5JtM3wYpWMJjsY5"
+     },
+     {
+      "address": "4kuFdbF2DsKcPwgSpJRJQ3K3uMitcHbKhNWpVQNKMGcv",
+      "pct": 3.19,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "6TLPwZfMwS5FpgpMLn6wh9cNBdDEQGyC9EStU82YVpP8"
+     },
+     {
+      "address": "9YFzhzfNyGrQwQRarxw7FWGjyMmAcAnMFdRj3cY1zBkF",
+      "pct": 2.5,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2492VDckB2XiVYopHaCvXpbqZ5x1Goz69wcVJY7xt389",
+      "pct": 2.17,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "HFHmZaJDA265Eokzt7WLcbXKqFDANhvNS5RF8TQi8DHa",
+      "pct": 1.62,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "9qn3W6TXv1ZpiNhFCpQVRWMsLdTcbbcu2eusVRtqQi9n"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "n_tx": 0,
+     "mints": [],
+     "error": "creator wallet has no history"
+    }
+   },
+   "_file": "VINE_1798201336.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:22:05+00:00",
+   "chain": "solana",
+   "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "symbol": "TWO",
+   "name": "TwoStrangers",
+   "price_usd": "0.001621",
+   "fdv": 1621923,
+   "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
+   "score": 90,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 1932 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 128586,
+    "vol24_usd": 132989,
+    "dex": "pumpswap",
+    "age_hours": 384.2,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 4.2,
+    "top10_pct": 21.1,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "3pzELs2dcLH266kjQxdEykktJcqUaDd5fDeKMyiPhaDV",
+    "holders": [
+     {
+      "address": "D7Q3y7gKbQd2F5wtbTLaGVRsUHprgiydGVZumkY83URt",
+      "pct": 4.16,
+      "insider": false
+     },
+     {
+      "address": "3Raau94Lt5nKABmGoT6ce2zYHJq8w7rrvM897dRr8oVW",
+      "pct": 3.8,
+      "insider": false
+     },
+     {
+      "address": "71TdWFdTssyXDiAM6S4bbyTYkcbcEfZBKPFodQAYQENr",
+      "pct": 2.8,
+      "insider": false
+     },
+     {
+      "address": "DUZtERzYTif2gzaCsya9UBs89Fn7not22vEKHQ2QuHb5",
+      "pct": 2.27,
+      "insider": false
+     },
+     {
+      "address": "4FVRhMGZ2L5ksv4Aa7QyK9BKJoa8Tg4CNVep8prS7ZGJ",
+      "pct": 1.71,
+      "insider": false
+     },
+     {
+      "address": "CmttB4Pq3vsgn4sb2qDRTwa4t3CtvVZALE8XSTugY7PQ",
+      "pct": 1.36,
+      "insider": false
+     },
+     {
+      "address": "6qf1maYirBv8eYhN7NVGGrAqEmxk9pMDVC7HEMcYg2KX",
+      "pct": 1.34,
+      "insider": false
+     },
+     {
+      "address": "7sZ6wGg8aek3AfVns3yUAo2bn68UnxVynkfCaAV6pxCh",
+      "pct": 1.3,
+      "insider": false
+     },
+     {
+      "address": "HqgJARAeLYFzAc55nW1RadpdXUoMdEs8vKJtFi6qkJfA",
+      "pct": 1.28,
+      "insider": false
+     },
+     {
+      "address": "7tXzC4j11X4nLnaE7g2yRVoUVRHWkDhtf8jBmJoXFL4J",
+      "pct": 1.05,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "D7Q3y7gKbQd2F5wtbTLaGVRsUHprgiydGVZumkY83URt",
+      "pct": 4.16,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "3Raau94Lt5nKABmGoT6ce2zYHJq8w7rrvM897dRr8oVW",
+      "pct": 3.8,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "71TdWFdTssyXDiAM6S4bbyTYkcbcEfZBKPFodQAYQENr",
+      "pct": 2.8,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "DUZtERzYTif2gzaCsya9UBs89Fn7not22vEKHQ2QuHb5",
+      "pct": 2.27,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "4FVRhMGZ2L5ksv4Aa7QyK9BKJoa8Tg4CNVep8prS7ZGJ",
+      "pct": 1.71,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "CmttB4Pq3vsgn4sb2qDRTwa4t3CtvVZALE8XSTugY7PQ",
+      "pct": 1.36,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "6qf1maYirBv8eYhN7NVGGrAqEmxk9pMDVC7HEMcYg2KX",
+      "pct": 1.34,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "7sZ6wGg8aek3AfVns3yUAo2bn68UnxVynkfCaAV6pxCh",
+      "pct": 1.3,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "3pzELs2dcLH266kjQxdEykktJcqUaDd5fDeKMyiPhaDV",
+     "n_tx_total": 23,
+     "n_mints": 1,
+     "n_checked": 1,
+     "live": 1,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112"
+     ],
+     "first_tx_ts": 1798077534,
+     "last_tx_ts": 1798190826
+    }
+   },
+   "_file": "TWO_1798201325.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:21:45+00:00",
+   "chain": "solana",
+   "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "symbol": "ANSEM",
+   "name": "The Black Bull",
+   "price_usd": "0.01875",
+   "fdv": 18709446,
+   "url": "https://dexscreener.com/solana/fnzky6x7entq1er3d225dqyt7ybfka4pskbmqhb8l3cc",
+   "score": 52,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 49.2% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 59.9% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 52 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 732165,
+    "vol24_usd": 128934,
+    "dex": "pumpswap",
+    "age_hours": 4599.3,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 49.2,
+    "top10_pct": 59.9,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "9ENSWnedBEAvVB7jJKZrLRZ9vuVuJdBE7uJt2oAsG1jr",
+    "holders": [
+     {
+      "address": "GdrKtm8einYWAfjWhAtmoi6Em5cqEitsF4u1GxZkL3f",
+      "pct": 49.23,
+      "insider": false
+     },
+     {
+      "address": "4NS9y9LTuUw927QgG13oojFcwAnkBnNwQVzGXdGfD6bj",
+      "pct": 3.12,
+      "insider": false
+     },
+     {
+      "address": "BmCXK8QFCHgjiqGm7peAtBbZpFPJNsp5fYP5rSRazMS8",
+      "pct": 1.95,
+      "insider": false
+     },
+     {
+      "address": "GQ9KnmgYLjkv3uB6EpTgXfYmX6eLYP35WXCkKrUgQTKK",
+      "pct": 1.13,
+      "insider": false
+     },
+     {
+      "address": "GZwuJej6yfJ5HJrqM5iSLzvxGFthCha5PZh1UAxr5GAU",
+      "pct": 1.09,
+      "insider": false
+     },
+     {
+      "address": "NubMtFhLpussJCe9hBB3BghNDKL8HwdTmVxp8rwTfr3",
+      "pct": 77.11,
+      "insider": false
+     },
+     {
+      "address": "9B8j2P3UbzbvvRMiBEKbKJo7DZzatY9T6gKYNfJScSwm",
+      "pct": 75.53,
+      "insider": false
+     },
+     {
+      "address": "8nsWUYzretuvBtnZN6PHcbbwS3AHhH7bqTyqyQPhNjvD",
+      "pct": 68.23,
+      "insider": false
+     },
+     {
+      "address": "CSrSnXpk9moZNhbChTjruzGUqHVYejNFNngNi7R8ExeT",
+      "pct": 65.29,
+      "insider": false
+     },
+     {
+      "address": "9LZcsPHfg2D7HVkQxXmEPfG92gCyGRP85E6wpF3srEB6",
+      "pct": 52.49,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "GdrKtm8einYWAfjWhAtmoi6Em5cqEitsF4u1GxZkL3f",
+      "pct": 49.23,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "4NS9y9LTuUw927QgG13oojFcwAnkBnNwQVzGXdGfD6bj",
+      "pct": 3.12,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "BmCXK8QFCHgjiqGm7peAtBbZpFPJNsp5fYP5rSRazMS8",
+      "pct": 1.95,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "G3wduAjRKB1dnjGCEEqwNtRKodeKJ4VBDbbiG5HfLLMB"
+     },
+     {
+      "address": "GQ9KnmgYLjkv3uB6EpTgXfYmX6eLYP35WXCkKrUgQTKK",
+      "pct": 1.13,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "CfkRCCS1fU87MN8LmYRj24jvXpdetYWGpghAGDDZmmY4"
+     },
+     {
+      "address": "GZwuJej6yfJ5HJrqM5iSLzvxGFthCha5PZh1UAxr5GAU",
+      "pct": 1.09,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "NubMtFhLpussJCe9hBB3BghNDKL8HwdTmVxp8rwTfr3",
+      "pct": 77.11,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9B8j2P3UbzbvvRMiBEKbKJo7DZzatY9T6gKYNfJScSwm",
+      "pct": 75.53,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "8nsWUYzretuvBtnZN6PHcbbwS3AHhH7bqTyqyQPhNjvD",
+      "pct": 68.23,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "n_tx": 0,
+     "mints": [],
+     "error": "creator wallet has no history"
+    }
+   },
+   "_file": "ANSEM_1798201305.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:21:36+00:00",
+   "chain": "solana",
+   "address": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
+   "symbol": "PARTY",
+   "name": "Afterparty",
+   "price_usd": "0.0002385",
+   "fdv": 238141,
+   "url": "https://dexscreener.com/solana/fmzamdcvjzbtpukfao2q9jf7fhldhwuwhpczsvvnsy2i",
+   "score": 84,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 58 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 31.3%",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 38383,
+    "vol24_usd": 140387,
+    "dex": "pumpswap",
+    "age_hours": 229.1,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 8.5,
+    "top10_pct": 31.3,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "HX83fc7xavdgVt3pKdhD9YXwuoXeGgs5xTSEEBu3ush6",
+    "holders": [
+     {
+      "address": "69tvNbpwWt4DaStAxJYsaSqpST4MbFMMpPC4G5zGhUSx",
+      "pct": 8.48,
+      "insider": false
+     },
+     {
+      "address": "8jE3665zy1w1HCdZ8i2x8QpedPwNc2W7LKoTCHtA65ET",
+      "pct": 3.06,
+      "insider": false
+     },
+     {
+      "address": "8Srfmv4PnjDv9A1uFPSBF3edwV9w6akfB38boC43369b",
+      "pct": 2.89,
+      "insider": false
+     },
+     {
+      "address": "4gMvWAMuc5Qu4tPLALE2Y9Y2hbsDLCj8bvKCvZhRV8fC",
+      "pct": 2.71,
+      "insider": false
+     },
+     {
+      "address": "53yLRLYGEDLbXmroLR2o27QuJuWXjAsYKeUUSc9FNy1Q",
+      "pct": 2.56,
+      "insider": false
+     },
+     {
+      "address": "Hjg8vGqvxEdYu4b4vELajAUV3aEzAuQHp3yjswMbhLCF",
+      "pct": 2.49,
+      "insider": false
+     },
+     {
+      "address": "E8hJmcFnuMq1FRh6JKEHrahh5jPZF2LLaVNP7zgkDd5q",
+      "pct": 2.48,
+      "insider": false
+     },
+     {
+      "address": "8yZa1vAkeH7YzcpJYp5dDPDeRAoiRMiaFDdCsH5txrZb",
+      "pct": 2.42,
+      "insider": false
+     },
+     {
+      "address": "Aih8wKmrxXyg4RW7v1w8uE6RMtirnHQcBH6rurwk8QfE",
+      "pct": 2.18,
+      "insider": false
+     },
+     {
+      "address": "6QtXYMGmqxb3CxFipJripczekuJVeRPwVp17qGLFinmt",
+      "pct": 2.04,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "69tvNbpwWt4DaStAxJYsaSqpST4MbFMMpPC4G5zGhUSx",
+      "pct": 8.48,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "8jE3665zy1w1HCdZ8i2x8QpedPwNc2W7LKoTCHtA65ET",
+      "pct": 3.06,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "8Srfmv4PnjDv9A1uFPSBF3edwV9w6akfB38boC43369b",
+      "pct": 2.89,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "4gMvWAMuc5Qu4tPLALE2Y9Y2hbsDLCj8bvKCvZhRV8fC",
+      "pct": 2.71,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "53yLRLYGEDLbXmroLR2o27QuJuWXjAsYKeUUSc9FNy1Q",
+      "pct": 2.56,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "Hjg8vGqvxEdYu4b4vELajAUV3aEzAuQHp3yjswMbhLCF",
+      "pct": 2.49,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "E8hJmcFnuMq1FRh6JKEHrahh5jPZF2LLaVNP7zgkDd5q",
+      "pct": 2.48,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "8yZa1vAkeH7YzcpJYp5dDPDeRAoiRMiaFDdCsH5txrZb",
+      "pct": 2.42,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "HX83fc7xavdgVt3pKdhD9YXwuoXeGgs5xTSEEBu3ush6",
+     "n_tx_total": 2,
+     "n_mints": 1,
+     "n_checked": 1,
+     "live": 1,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112"
+     ],
+     "first_tx_ts": 1798094180,
+     "last_tx_ts": 1798094221
+    }
+   },
+   "_file": "PARTY_1798201296.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:21:23+00:00",
+   "chain": "solana",
+   "address": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+   "symbol": "LAMPORT",
+   "name": "Lamport Robotics",
+   "price_usd": "0.0005580",
+   "fdv": 558099,
+   "url": "https://dexscreener.com/solana/2zjpqenytuge237cs9x5fhprxhpauc6dbx5jlv5fqyv7",
+   "score": 72,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 14.9%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 221 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 39.8%",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 60930,
+    "vol24_usd": 153968,
+    "dex": "raydium",
+    "age_hours": 1192.7,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Raydium",
+    "top1_pct": 14.9,
+    "top10_pct": 39.8,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": null,
+    "holders": [
+     {
+      "address": "423LUiENLiZg1sidKzmZmtQABrqdNCV84A3KVa5GviuA",
+      "pct": 14.95,
+      "insider": false
+     },
+     {
+      "address": "EbiXonterxcrmDLrcr3A2swDyQyqbMRnCJcyvckHbYVL",
+      "pct": 5.32,
+      "insider": false
+     },
+     {
+      "address": "2soc9ZHLwLHXgcHBbADVouRcAhwjpuTJYAVTj813D8vo",
+      "pct": 4.11,
+      "insider": false
+     },
+     {
+      "address": "9LNNjLqRKmyGGGQPxZGw4SsEtrF5zR8711pVtuAv8E72",
+      "pct": 3.11,
+      "insider": false
+     },
+     {
+      "address": "4RKhN5uxHLzxj7vHpbtBppgitRqugZ13r4oDNt5okzCx",
+      "pct": 2.99,
+      "insider": false
+     },
+     {
+      "address": "5BFkzDiXdNJSPqM4wrntrZMkQUM5pKBcWLYzpTkhmB4U",
+      "pct": 2.2,
+      "insider": false
+     },
+     {
+      "address": "8ErQBgfmQYPVTrQ3kjyH9NoYRB9DyiyqiUiSfpoy5kYX",
+      "pct": 1.89,
+      "insider": false
+     },
+     {
+      "address": "GUhwZ6xF9Z7riZpqvLkrbDuWtTWNuWrJPmp8iQogxKGG",
+      "pct": 1.86,
+      "insider": false
+     },
+     {
+      "address": "6Waxdr2iZnyw5ykz3ujjzHUHbvmi1J8kq8WJMPdzpUk",
+      "pct": 1.72,
+      "insider": false
+     },
+     {
+      "address": "3QmjaJ3ysiFC2jTA7qqweLMNeoQiHkCqt9AHhDdDmxmV",
+      "pct": 1.67,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "423LUiENLiZg1sidKzmZmtQABrqdNCV84A3KVa5GviuA",
+      "pct": 14.95,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "EbiXonterxcrmDLrcr3A2swDyQyqbMRnCJcyvckHbYVL",
+      "pct": 5.32,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "2soc9ZHLwLHXgcHBbADVouRcAhwjpuTJYAVTj813D8vo",
+      "pct": 4.11,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9LNNjLqRKmyGGGQPxZGw4SsEtrF5zR8711pVtuAv8E72",
+      "pct": 3.11,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "4RKhN5uxHLzxj7vHpbtBppgitRqugZ13r4oDNt5okzCx",
+      "pct": 2.99,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "5BFkzDiXdNJSPqM4wrntrZMkQUM5pKBcWLYzpTkhmB4U",
+      "pct": 2.2,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "8ErQBgfmQYPVTrQ3kjyH9NoYRB9DyiyqiUiSfpoy5kYX",
+      "pct": 1.89,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "GUhwZ6xF9Z7riZpqvLkrbDuWtTWNuWrJPmp8iQogxKGG",
+      "pct": 1.86,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": null
+   },
+   "_file": "LAMPORT_1798201283.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:21:13+00:00",
+   "chain": "solana",
+   "address": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+   "symbol": "SPX",
+   "name": "SPX6900 (Wormhole)",
+   "price_usd": "0.2710",
+   "fdv": 33998498,
+   "url": "https://dexscreener.com/solana/9t1h1udj558impnkepsn1fqkpc4xspq6cqsf6uestftr",
+   "score": 75,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Mint authority LIVE \u2014 dev can mint infinite supply",
+     "pts": 15
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 106 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 1414413,
+    "vol24_usd": 123294,
+    "dex": "raydium",
+    "age_hours": 26408.7,
+    "mint_revoked": false,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 3.4,
+    "top10_pct": 16.9,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": null,
+    "holders": [
+     {
+      "address": "rFkn84fuSQ3ovZECNLF7JnX5xy1to6KR7LM6TSQtKgT",
+      "pct": 3.38,
+      "insider": false
+     },
+     {
+      "address": "3nzA4jCubUTj7NtSZHMqAoLt7Ajka7wx8RvJr3GfUqcX",
+      "pct": 2.78,
+      "insider": false
+     },
+     {
+      "address": "ArPZ2bPBuXpX9kVpHJrVdfvy2G9MsJhQk36crnNbNF11",
+      "pct": 2.66,
+      "insider": false
+     },
+     {
+      "address": "8iAyyLJ4EA8WCTxXhV6XwXfTQeKaZuWDRyrCtMgQTTuz",
+      "pct": 1.84,
+      "insider": false
+     },
+     {
+      "address": "FRZxy2GWRrUdvwdHeR2JAvRUoYNJsyM57prQLzW2xT8N",
+      "pct": 1.31,
+      "insider": false
+     },
+     {
+      "address": "4J2YQP9G6kKsfY9PhhjMEXyFP9eHW41iSBK3cuVCEFc8",
+      "pct": 1.29,
+      "insider": false
+     },
+     {
+      "address": "Hh2FkG7W6NVrRNCERJSW4CjY8iNocdcQNrwT7Voj2Wv3",
+      "pct": 98.39,
+      "insider": false
+     },
+     {
+      "address": "BpXmhAdWNCTqaeD5ydqFCfp58SSPspyo36tvoR99eCYA",
+      "pct": 98.16,
+      "insider": false
+     },
+     {
+      "address": "3g3Kg25eRoUDoorXhPDq73qmFuXZQR5zngzn2uLBm7T1",
+      "pct": 90.65,
+      "insider": false
+     },
+     {
+      "address": "HQMaiUnx6U96UrptH3PZuuF76q13U6DJ9w5WCm8oaKaJ",
+      "pct": 77.64,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "rFkn84fuSQ3ovZECNLF7JnX5xy1to6KR7LM6TSQtKgT",
+      "pct": 3.38,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "3nzA4jCubUTj7NtSZHMqAoLt7Ajka7wx8RvJr3GfUqcX",
+      "pct": 2.78,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "8GykyUdwMVagNAYBRUYhah8PnWZfmDFz3i6Qjds6HCmd"
+     },
+     {
+      "address": "ArPZ2bPBuXpX9kVpHJrVdfvy2G9MsJhQk36crnNbNF11",
+      "pct": 2.66,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "8iAyyLJ4EA8WCTxXhV6XwXfTQeKaZuWDRyrCtMgQTTuz",
+      "pct": 1.84,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "FRZxy2GWRrUdvwdHeR2JAvRUoYNJsyM57prQLzW2xT8N",
+      "pct": 1.31,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "4J2YQP9G6kKsfY9PhhjMEXyFP9eHW41iSBK3cuVCEFc8",
+      "pct": 1.29,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "Hh2FkG7W6NVrRNCERJSW4CjY8iNocdcQNrwT7Voj2Wv3",
+      "pct": 98.39,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "BpXmhAdWNCTqaeD5ydqFCfp58SSPspyo36tvoR99eCYA",
+      "pct": 98.16,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": null
+   },
+   "_file": "SPX_1798201273.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:21:04+00:00",
+   "chain": "solana",
+   "address": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+   "symbol": "BEAT",
+   "name": "Heartbeat",
+   "price_usd": "0.0003538",
+   "fdv": 352752,
+   "url": "https://dexscreener.com/solana/12y22nrwkkem7evms59xr8vfcbolu1aqspmtv77dqxv2",
+   "score": 72,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 11.4%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 479 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 38.6%",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 66933,
+    "vol24_usd": 178533,
+    "dex": "pumpswap",
+    "age_hours": 319.1,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 11.4,
+    "top10_pct": 38.6,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "JDdRUk7tdGbRNk9t8VYqEEhiabrRD2qiPMER764dqKSx",
+    "holders": [
+     {
+      "address": "AG1eA6Sfq7zt6oEb8yKHfuY5V4abzhfXvqdncNme8M4s",
+      "pct": 11.39,
+      "insider": false
+     },
+     {
+      "address": "B2icZTUTe4A9pmPrAYRDWgsFeXh8q47fEg82m46iW2rU",
+      "pct": 5.8,
+      "insider": false
+     },
+     {
+      "address": "2tVQrNtHmTb3Ycp9GwMzC47rPEU5k29xLmijjaF9QYVr",
+      "pct": 3.64,
+      "insider": false
+     },
+     {
+      "address": "HyYU88utUEL5xRnKGCf6vdUz93KQ7yYKJCdiUJiXAiuo",
+      "pct": 3.48,
+      "insider": false
+     },
+     {
+      "address": "3LRQjtai1vcXQVH6G1X3dhuQkztHpdHBN2CXvdSJ5B1S",
+      "pct": 3.22,
+      "insider": false
+     },
+     {
+      "address": "B6TYo5XTEjtX9QQDYpPcibmzGw7vezb36eA6gupzAbtm",
+      "pct": 2.98,
+      "insider": false
+     },
+     {
+      "address": "2G9bXoAj7JGwNr1i5Bgsg3foCvA1WyaayxNasSVvBghn",
+      "pct": 2.49,
+      "insider": false
+     },
+     {
+      "address": "4wGP2xvmbhhcgiTZD7ShcACfW9eg8BuPM2RfnUxLiVbu",
+      "pct": 2.34,
+      "insider": false
+     },
+     {
+      "address": "724bfYczB2LLUpBCanqCJQTSFshcMwrPKNUd3dndjHpb",
+      "pct": 1.63,
+      "insider": false
+     },
+     {
+      "address": "5f3axr2nxZcx9ZgNwzPZmamNFSpktkmtre4zFSzSE4ac",
+      "pct": 1.57,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "AG1eA6Sfq7zt6oEb8yKHfuY5V4abzhfXvqdncNme8M4s",
+      "pct": 11.39,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "B2icZTUTe4A9pmPrAYRDWgsFeXh8q47fEg82m46iW2rU",
+      "pct": 5.8,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2tVQrNtHmTb3Ycp9GwMzC47rPEU5k29xLmijjaF9QYVr",
+      "pct": 3.64,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "HyYU88utUEL5xRnKGCf6vdUz93KQ7yYKJCdiUJiXAiuo",
+      "pct": 3.48,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "3LRQjtai1vcXQVH6G1X3dhuQkztHpdHBN2CXvdSJ5B1S",
+      "pct": 3.22,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "B6TYo5XTEjtX9QQDYpPcibmzGw7vezb36eA6gupzAbtm",
+      "pct": 2.98,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "2G9bXoAj7JGwNr1i5Bgsg3foCvA1WyaayxNasSVvBghn",
+      "pct": 2.49,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "4wGP2xvmbhhcgiTZD7ShcACfW9eg8BuPM2RfnUxLiVbu",
+      "pct": 2.34,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "JDdRUk7tdGbRNk9t8VYqEEhiabrRD2qiPMER764dqKSx",
+     "n_tx_total": 1000,
+     "n_mints": 2,
+     "n_checked": 2,
+     "live": 2,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112",
+      "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump"
+     ],
+     "first_tx_ts": 1798184952,
+     "last_tx_ts": 1798201240
+    }
+   },
+   "_file": "BEAT_1798201264.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:20:30+00:00",
+   "chain": "solana",
+   "address": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+   "symbol": "ETCHY",
+   "name": "Etchy",
+   "price_usd": "0.009513",
+   "fdv": 8099405,
+   "url": "https://dexscreener.com/solana/a17ssu23iadcwlx5ykz7qxpgdlptpcsegfl9dbzjphx2",
+   "score": 66,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 17.6%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 50.7% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 344 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 262203,
+    "vol24_usd": 52421,
+    "dex": "meteora",
+    "age_hours": 1747.5,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Meteora",
+    "top1_pct": 17.6,
+    "top10_pct": 50.7,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": null,
+    "holders": [
+     {
+      "address": "Bvj4gAfpvv7zRdF6mz7XXp2soTsGuvGrYXs1bzEYvmsn",
+      "pct": 17.65,
+      "insider": false
+     },
+     {
+      "address": "DzsJSusaBqinSo72UpoPFpKquJp69ALaRfqLHY8aobMB",
+      "pct": 11.12,
+      "insider": false
+     },
+     {
+      "address": "8kahGKvkpnvf8VN8b2acNdbKMjwvKJMecR7KRsQSqbyM",
+      "pct": 4.19,
+      "insider": false
+     },
+     {
+      "address": "78vNbPk39ae31RQrWGx3nyDEkdDEjaQbfi9eJb8VMerA",
+      "pct": 3.5,
+      "insider": false
+     },
+     {
+      "address": "FEM3Prr5NCMdmUPTsMPiYbASHZnPBJ1vNNXbzjxEdaRk",
+      "pct": 2.7,
+      "insider": false
+     },
+     {
+      "address": "2JbAaX6K6Ey15wBmoPmYybAKG9FFyvPjN65wqU6UZY1V",
+      "pct": 2.62,
+      "insider": false
+     },
+     {
+      "address": "DNNnHDgpofDN9DSfaHXttNJ1da4PswmQqF8iNhyH2436",
+      "pct": 2.6,
+      "insider": false
+     },
+     {
+      "address": "2vWKg6FmL3defw1E8Ja42gGBVZp78stBNh3oWchs58iq",
+      "pct": 2.51,
+      "insider": false
+     },
+     {
+      "address": "7dFno6SbGFSZUX83Jt4ySM4UPsRaEmp9dmsoUpfwHSud",
+      "pct": 1.97,
+      "insider": false
+     },
+     {
+      "address": "BRfurmtyS9dYUdbvzSPuawTZGMiUbinAMGJUVWdogqCi",
+      "pct": 1.81,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "Bvj4gAfpvv7zRdF6mz7XXp2soTsGuvGrYXs1bzEYvmsn",
+      "pct": 17.65,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "DzsJSusaBqinSo72UpoPFpKquJp69ALaRfqLHY8aobMB",
+      "pct": 11.12,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "3WNuMcmjsBjAQVPmX6GT2RcFkfXiv2bZsbieUs5NM3vL"
+     },
+     {
+      "address": "8kahGKvkpnvf8VN8b2acNdbKMjwvKJMecR7KRsQSqbyM",
+      "pct": 4.19,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "78vNbPk39ae31RQrWGx3nyDEkdDEjaQbfi9eJb8VMerA",
+      "pct": 3.5,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "FEM3Prr5NCMdmUPTsMPiYbASHZnPBJ1vNNXbzjxEdaRk",
+      "pct": 2.7,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2JbAaX6K6Ey15wBmoPmYybAKG9FFyvPjN65wqU6UZY1V",
+      "pct": 2.62,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "DNNnHDgpofDN9DSfaHXttNJ1da4PswmQqF8iNhyH2436",
+      "pct": 2.6,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2vWKg6FmL3defw1E8Ja42gGBVZp78stBNh3oWchs58iq",
+      "pct": 2.51,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": null
+   },
+   "_file": "ETCHY_1798201230.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:20:22+00:00",
+   "chain": "solana",
+   "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "symbol": "mihao",
+   "name": "ni hao cat",
+   "price_usd": "0.003480",
+   "fdv": 3274846,
+   "url": "https://dexscreener.com/solana/ho1asg6wgh1ffxdehrk2f4ggt1hoxo9s5jclmdqeyebz",
+   "score": 85,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 41 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Creator holds 3.5%",
+     "pts": 5
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 238201,
+    "vol24_usd": 178326,
+    "dex": "pumpswap",
+    "age_hours": 1459.6,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 3.5,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 5.7,
+    "top10_pct": 25.8,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "9tH2zRYdS3X7PEcsPno3GST1EHe8GX8CSNih1pKpamAp",
+    "holders": [
+     {
+      "address": "CLoF2bGdy6aMMHQJh9XRiPGsCLraa7vDGvTpzDaY6NWU",
+      "pct": 5.74,
+      "insider": false
+     },
+     {
+      "address": "89CqDHrBBzZyrYk2JEMMyYKcczrV6QfkAqfBEW2CWB9c",
+      "pct": 3.64,
+      "insider": false
+     },
+     {
+      "address": "E56ioc2kQY82oDfMDLxDEznbSvTVfYYJS1FsGXHA9Syi",
+      "pct": 3.48,
+      "insider": false
+     },
+     {
+      "address": "HGth8ewUEtE5mjpdMxSHvG4r76XkGyJqBDyhUbH8AzSg",
+      "pct": 3.19,
+      "insider": false
+     },
+     {
+      "address": "293DiP5XzGscpnH9yEYUduw6FHPR9ubnmSrZ9evZdMuY",
+      "pct": 2.13,
+      "insider": false
+     },
+     {
+      "address": "EoqqCEeunF6xNNHHucRpCfmWp3ReXF2jrKus5vS87yES",
+      "pct": 2.08,
+      "insider": false
+     },
+     {
+      "address": "9cYDmGwFiSEM2H74BxsBHuzXt2HKk2aRVeqrTyCbjzRB",
+      "pct": 1.74,
+      "insider": false
+     },
+     {
+      "address": "4N6uWPHUNHHFDtpF1L8ZnnNtWVUx2BTA3azXK4tKo2gV",
+      "pct": 1.29,
+      "insider": false
+     },
+     {
+      "address": "BpGfxzXtLuVuovujPN1KHR7Hpbv85UpV4JK55s8s3VwV",
+      "pct": 1.28,
+      "insider": false
+     },
+     {
+      "address": "GPyGZzP4cBX8PdHyTCtAeqNket15iGGEpa4ZHMwdD1bh",
+      "pct": 1.26,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "CLoF2bGdy6aMMHQJh9XRiPGsCLraa7vDGvTpzDaY6NWU",
+      "pct": 5.74,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "89CqDHrBBzZyrYk2JEMMyYKcczrV6QfkAqfBEW2CWB9c",
+      "pct": 3.64,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "G3wduAjRKB1dnjGCEEqwNtRKodeKJ4VBDbbiG5HfLLMB"
+     },
+     {
+      "address": "E56ioc2kQY82oDfMDLxDEznbSvTVfYYJS1FsGXHA9Syi",
+      "pct": 3.48,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "HGth8ewUEtE5mjpdMxSHvG4r76XkGyJqBDyhUbH8AzSg",
+      "pct": 3.19,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "293DiP5XzGscpnH9yEYUduw6FHPR9ubnmSrZ9evZdMuY",
+      "pct": 2.13,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "EoqqCEeunF6xNNHHucRpCfmWp3ReXF2jrKus5vS87yES",
+      "pct": 2.08,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9cYDmGwFiSEM2H74BxsBHuzXt2HKk2aRVeqrTyCbjzRB",
+      "pct": 1.74,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "4N6uWPHUNHHFDtpF1L8ZnnNtWVUx2BTA3azXK4tKo2gV",
+      "pct": 1.29,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "9tH2zRYdS3X7PEcsPno3GST1EHe8GX8CSNih1pKpamAp",
+     "n_tx_total": 437,
+     "n_mints": 4,
+     "n_checked": 4,
+     "live": 3,
+     "dead": 1,
+     "zombie": 0,
+     "dead_rate": 0.25,
+     "serial": false,
+     "mints": [
+      "Gsex8ZfMSyseJ8Yex8ub29YZoT4qvNgkFanrMtuTpump",
+      "So11111111111111111111111111111111111111112",
+      "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "DRb8V9MRvsvkNHJn52ToE1NDUnhCihbfCh3mYeCSsVKL"
+     ],
+     "first_tx_ts": 1798073880,
+     "last_tx_ts": 1798200648
+    }
+   },
+   "_file": "mihao_1798201222.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:19:41+00:00",
+   "chain": "solana",
+   "address": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+   "symbol": "BP",
+   "name": "Backpack",
+   "price_usd": "0.6745",
+   "fdv": 674501568,
+   "url": "https://dexscreener.com/solana/6qz7thwqvcjf3hydglukalbuk6eyjkezxzmwlaeiwfjd",
+   "score": 41,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 75.0% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Mint authority LIVE \u2014 dev can mint infinite supply",
+     "pts": 15
+    },
+    {
+     "sev": "HIGH",
+     "text": "Freeze authority LIVE \u2014 dev can freeze your wallet",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 96.3% \u2014 thin float casino",
+     "pts": 12
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 2025831,
+    "vol24_usd": 219288,
+    "dex": "meteora",
+    "age_hours": 6647.6,
+    "mint_revoked": false,
+    "freeze_revoked": false,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 75.0,
+    "top10_pct": 96.3,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "9WuLtetAsaXeS7qYnv45yzMLCZwqMpaAJSF3KYp5J8tn",
+    "holders": [
+     {
+      "address": "2pWK2bHBah35yPDQdndtwTXry1JtR8LKF59tQrqgaU6s",
+      "pct": 75.0,
+      "insider": false
+     },
+     {
+      "address": "CBGt4r6n5KyPpV5D3XZaoFJReHGiNC1YbRqrY2zKKTaE",
+      "pct": 18.82,
+      "insider": false
+     },
+     {
+      "address": "5u3vBJ3jBhvCAMLEkLPCrpfRT45LKvTf3HtbEQtbadaM",
+      "pct": 1.61,
+      "insider": false
+     },
+     {
+      "address": "2yQTF47uLAzi4JdpvirARK9mGkfA8tVt8G1k3qHuPX3Q",
+      "pct": 20.03,
+      "insider": false
+     },
+     {
+      "address": "VUEyRHYzJNHehVrJDGfpnhCUF1Z4wh2jipw6JE5D6rK",
+      "pct": 18.55,
+      "insider": false
+     },
+     {
+      "address": "FceM8mm7GwNWJiwDCauXMTmnwoXSSVe7hExn56zsSpg9",
+      "pct": 15.58,
+      "insider": false
+     },
+     {
+      "address": "Dzm8rZSt7mZhUaqurgraEi5UugVuSWVHwiWtA9ULNeuc",
+      "pct": 10.0,
+      "insider": false
+     },
+     {
+      "address": "CNp4wRvEv4Spu9TJDpVfmpwbjZUvNaR4LUjrgNEuh6K2",
+      "pct": 9.55,
+      "insider": false
+     },
+     {
+      "address": "B6bz9VxhdDSQxrbLfB9ZogSUEM1xkvQK1cY7SD7AAnw6",
+      "pct": 8.76,
+      "insider": false
+     },
+     {
+      "address": "Ch3d7cNCJCzGcaUibFBuNkVGqq4pwsAkcbL5X31nvqcM",
+      "pct": 8.54,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "2pWK2bHBah35yPDQdndtwTXry1JtR8LKF59tQrqgaU6s",
+      "pct": 75.0,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "CBGt4r6n5KyPpV5D3XZaoFJReHGiNC1YbRqrY2zKKTaE",
+      "pct": 18.82,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "5u3vBJ3jBhvCAMLEkLPCrpfRT45LKvTf3HtbEQtbadaM",
+      "pct": 1.61,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2yQTF47uLAzi4JdpvirARK9mGkfA8tVt8G1k3qHuPX3Q",
+      "pct": 20.03,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "VUEyRHYzJNHehVrJDGfpnhCUF1Z4wh2jipw6JE5D6rK",
+      "pct": 18.55,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "FceM8mm7GwNWJiwDCauXMTmnwoXSSVe7hExn56zsSpg9",
+      "pct": 15.58,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "Dzm8rZSt7mZhUaqurgraEi5UugVuSWVHwiWtA9ULNeuc",
+      "pct": 10.0,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "CNp4wRvEv4Spu9TJDpVfmpwbjZUvNaR4LUjrgNEuh6K2",
+      "pct": 9.55,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "n_tx": 0,
+     "mints": [],
+     "error": "creator wallet has no history"
+    }
+   },
+   "_file": "BP_1798201181.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:19:30+00:00",
+   "chain": "solana",
+   "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "symbol": "Fartcoin ",
+   "name": "Fartcoin ",
+   "price_usd": "0.06824",
+   "fdv": 68239786,
+   "url": "https://dexscreener.com/solana/bzc9nzfmqkxr6fz1dbph7bdf9broyef6pnzesp7v5iiw",
+   "score": 64,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Serial deployer: 20/22 of this dev's launches are corpses (91% rug rate)",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 2548 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "HIGH",
+     "text": "Syndicate detected: 2 top holders all bankrolled by the same wallet (6LY1JzAFVZsP\u2026)",
+     "pts": 8
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 31.7%",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 4046544,
+    "vol24_usd": 190695,
+    "dex": "raydium",
+    "age_hours": 19158.2,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 4.4,
+    "top10_pct": 31.7,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM",
+    "holders": [
+     {
+      "address": "A5hedUCDmFsPV6zMGyt7YDUqctYAmQNE3hDw1kvzRFPa",
+      "pct": 4.44,
+      "insider": false
+     },
+     {
+      "address": "5uFEy2hG2bAogXRVWwUNQUkPqcNUgg1iLUsSAmCUn8J6",
+      "pct": 4.42,
+      "insider": false
+     },
+     {
+      "address": "ErJLDKQy1Jna9m1LpbLJEXGiEc6yDFxkBu1mXAEZea5o",
+      "pct": 4.19,
+      "insider": false
+     },
+     {
+      "address": "6KmDBCqrc2Xy3AsLvUCd9vp8uNAH8fSAAvC6fBqhFH1W",
+      "pct": 3.75,
+      "insider": false
+     },
+     {
+      "address": "7bxbfwXi1CY7zWUXW35PBMZjhPD27SarVuHaehMzR2Fn",
+      "pct": 2.96,
+      "insider": false
+     },
+     {
+      "address": "9LeMKN66fnVncvfmSypTgJSkX7Y2pQXNqyR3qEa4JwYi",
+      "pct": 2.71,
+      "insider": false
+     },
+     {
+      "address": "2fruqwJNBaeuswg6csiLVgD7SrfV6KD6H2Y4wRpVmZwR",
+      "pct": 2.69,
+      "insider": false
+     },
+     {
+      "address": "49LvpKa2qt2o1XvS1Qzxq4fCDJtU7QSoHMtDgLUMCDfS",
+      "pct": 2.32,
+      "insider": false
+     },
+     {
+      "address": "24xJjzetMhTCbnhu29Z9vCu6w2oWY8X9FSLLLijnESvH",
+      "pct": 2.2,
+      "insider": false
+     },
+     {
+      "address": "8t31D5GjZ8ei6werjaFs7NFZXVdgC3RRNjckEJvcnM6j",
+      "pct": 2.06,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "A5hedUCDmFsPV6zMGyt7YDUqctYAmQNE3hDw1kvzRFPa",
+      "pct": 4.44,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF"
+     },
+     {
+      "address": "5uFEy2hG2bAogXRVWwUNQUkPqcNUgg1iLUsSAmCUn8J6",
+      "pct": 4.42,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "APhyMCpYjQ9RdEBn8cs4ifyBXjxAS5JtM3wYpWMJjsY5"
+     },
+     {
+      "address": "ErJLDKQy1Jna9m1LpbLJEXGiEc6yDFxkBu1mXAEZea5o",
+      "pct": 4.19,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "CfkRCCS1fU87MN8LmYRj24jvXpdetYWGpghAGDDZmmY4"
+     },
+     {
+      "address": "6KmDBCqrc2Xy3AsLvUCd9vp8uNAH8fSAAvC6fBqhFH1W",
+      "pct": 3.75,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF"
+     },
+     {
+      "address": "7bxbfwXi1CY7zWUXW35PBMZjhPD27SarVuHaehMzR2Fn",
+      "pct": 2.96,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "GJvewfRjqTUPtx6WsBSUnaFbdgXwgXnWfpDyLm65T4YA"
+     },
+     {
+      "address": "9LeMKN66fnVncvfmSypTgJSkX7Y2pQXNqyR3qEa4JwYi",
+      "pct": 2.71,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "2fruqwJNBaeuswg6csiLVgD7SrfV6KD6H2Y4wRpVmZwR",
+      "pct": 2.69,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "28RWPC6XPxSxUVjd27KiNRtcHVxKtd6cjms7eBcxiqdV"
+     },
+     {
+      "address": "49LvpKa2qt2o1XvS1Qzxq4fCDJtU7QSoHMtDgLUMCDfS",
+      "pct": 2.32,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "EFE3j1pcSP1paUzA86zW7989ZjsFP2J7ginyUqo4ewqR"
+     }
+    ],
+    "syndicates": [
+     {
+      "funder": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+      "wallets": [
+       "A5hedUCDmFsP",
+       "6KmDBCqrc2Xy"
+      ]
+     }
+    ],
+    "deployer": {
+     "creator": "TSLvdd1pWpHVjahSpsvCXUbgwsL3JAcvokwaKt1eokM",
+     "n_tx_total": 1000,
+     "n_mints": 22,
+     "n_checked": 22,
+     "live": 2,
+     "dead": 20,
+     "zombie": 0,
+     "dead_rate": 0.91,
+     "serial": true,
+     "mints": [
+      "3DUb6AELC8m7vFdMu73mAX11rWQZbFs1qXT2eEnjpump",
+      "So11111111111111111111111111111111111111112",
+      "2P4Rxp8KFE6vFjJkQNZt1e664zybU6WCPiw88hMZpump",
+      "FvvWSSm8bcAjbZZ1Hq1iWhhoahsosi2xaJVZy7gBu7iC",
+      "7VRNzqJHyifspUTfk4KMAjXrEdPbZuCcVdevdDtvkWoi",
+      "FjkX4fqjdkUduV7kgCgPMCdd7DRXUjqwEXifmDKU927q",
+      "9Ax5kzePj8tZGivDQ4pKGjPNtGZ5rB15CgwawsDKde2w",
+      "Bd3fKYa1AP9oZdYp3jHSHZ1ujeVBo7smj8sG5m9P7qov",
+      "8RY5ZvPFUE3BqfHXdx9pjnEHRejjqy96zV8tHBbQB62Y",
+      "6Mrg8AZ1ETRDjJ4vzMwbihbrz8ZhctPk8dYBoFgHajXB",
+      "5ZssYdKoFTjhtiSDoUDyF7VjRGMr7pwvHokgcbEmpump",
+      "2RmvSJwhYuxguBdm3hFdAaa39mSTWmQ1TgY2oMLv2PSB",
+      "XQV1m9iAg24DQhvP3tUBtqNvqJbpG5XAyzZ7iovfxvt",
+      "8uB5S5KNZEQBz8aFr2a3EbEaSqAzHdPTaCZ1DefJRwek",
+      "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "Cn8P1eU5AZBTYrXVqWVF3pztxHRMbPGq6hVr1q6mrxiB",
+      "EARt3e3ZyuUcTcSGXGbdqGnrJExJtQztkmEPeaPz99fR",
+      "QbpWMWrEB3RfLXwxTn6fPqS4G2Tx5mtFW1JWaBf5nu3",
+      "6Cs4YzVeYMcXHDACSJh8heN8ArLiBLhPBcav5iP6m2rP",
+      "BUNTTfCc6k2viLoSgZd5NoVrX38A1p9cV5QfdWav8BcB",
+      "EXheRaNXGzQqs2PC2DZJa4J6ZPAz3o7m4hWaCTiJPyqr",
+      "7oSbtvo1QsoFLAPANesLHYQydrjMRJmwTQRPD5anpump"
+     ],
+     "first_tx_ts": 1798198931,
+     "last_tx_ts": 1798200755
+    }
+   },
+   "_file": "Fartcoin_1798201170.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:19:19+00:00",
+   "chain": "solana",
+   "address": "HSg428sinDGdp1LyEvDUdPypKEMCRWq6QG9LvRsRMkXS",
+   "symbol": "Yobu",
+   "name": "Yobu",
+   "price_usd": "0.000007371",
+   "fdv": 7371,
+   "url": "https://dexscreener.com/solana/7gcdc5tzsn5p3ebcvq8savee9dietix1csiuny3tmsts",
+   "score": 44,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 40.0% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 72.3% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 57 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Thin liquidity ($4,748)",
+     "pts": 8
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 80x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 4748,
+    "vol24_usd": 378858,
+    "dex": "pumpswap",
+    "age_hours": 18.6,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 40.0,
+    "top10_pct": 72.3,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "JCBLQVvTyKX9T1etZZGZJFDgaxdDa4jW26xxFsFhdKV2",
+    "holders": [
+     {
+      "address": "3vnyi5TPAfNh5bDyc5cR14GqMYmVR5ybRYCCjVBvrAGd",
+      "pct": 39.95,
+      "insider": false
+     },
+     {
+      "address": "7jzj2o1omsNyBq8ZrwFQc6Pxs43759m9xReQSVmEMxPk",
+      "pct": 10.4,
+      "insider": false
+     },
+     {
+      "address": "2arrRcB7SxeQsmCYrVpC3pLotVQfXjmnAy7mGeyP8DSk",
+      "pct": 4.03,
+      "insider": false
+     },
+     {
+      "address": "7tuYv66FmLFvKVpwxNrV4aQboSEi4zqFrDPMSBn5jkgC",
+      "pct": 3.1,
+      "insider": false
+     },
+     {
+      "address": "Bh8bor3wtuTUcK2fjNS3KVLkW5dx313emrxeA7QPsBfa",
+      "pct": 3.08,
+      "insider": false
+     },
+     {
+      "address": "8UKtGAWJX2Qhd3i1Jr1AGmWj3tPYfxF5pMHHiCDnYVNF",
+      "pct": 3.03,
+      "insider": false
+     },
+     {
+      "address": "3Yuv6fb1xSsd84CMYkVWShug8hDvQMDyTNCP5ogjWL3A",
+      "pct": 2.58,
+      "insider": false
+     },
+     {
+      "address": "HtKdiHEKurByBBZZC5SRuHMHpqA64DYwADtUQzum25YS",
+      "pct": 2.08,
+      "insider": false
+     },
+     {
+      "address": "AQrFWpshVKDELS3SCfavZw65z7uzp7VG2TCX43Yzn2WB",
+      "pct": 2.02,
+      "insider": false
+     },
+     {
+      "address": "BFXANdCDtJuaW8gd985pa2P3vzbQxugDiveQKCLsr1Dm",
+      "pct": 2.0,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "3vnyi5TPAfNh5bDyc5cR14GqMYmVR5ybRYCCjVBvrAGd",
+      "pct": 39.95,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "7jzj2o1omsNyBq8ZrwFQc6Pxs43759m9xReQSVmEMxPk",
+      "pct": 10.4,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "bwamJzztZsepfkteWRChggmXuiiCQvpLqPietdNfSXa"
+     },
+     {
+      "address": "2arrRcB7SxeQsmCYrVpC3pLotVQfXjmnAy7mGeyP8DSk",
+      "pct": 4.03,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "Em8J3gBWapfVBGVhVipwQnLrqCvnWBnLajw6XFsFECPF"
+     },
+     {
+      "address": "7tuYv66FmLFvKVpwxNrV4aQboSEi4zqFrDPMSBn5jkgC",
+      "pct": 3.1,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "Bh8bor3wtuTUcK2fjNS3KVLkW5dx313emrxeA7QPsBfa",
+      "pct": 3.08,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "8UKtGAWJX2Qhd3i1Jr1AGmWj3tPYfxF5pMHHiCDnYVNF",
+      "pct": 3.03,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "3Yuv6fb1xSsd84CMYkVWShug8hDvQMDyTNCP5ogjWL3A",
+      "pct": 2.58,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "HtKdiHEKurByBBZZC5SRuHMHpqA64DYwADtUQzum25YS",
+      "pct": 2.08,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "JCBLQVvTyKX9T1etZZGZJFDgaxdDa4jW26xxFsFhdKV2",
+     "n_tx_total": 7,
+     "n_mints": 2,
+     "n_checked": 2,
+     "live": 1,
+     "dead": 0,
+     "zombie": 1,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112",
+      "HSg428sinDGdp1LyEvDUdPypKEMCRWq6QG9LvRsRMkXS"
+     ],
+     "first_tx_ts": 1798134225,
+     "last_tx_ts": 1798144549
+    }
+   },
+   "_file": "Yobu_1798201159.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:18:59+00:00",
+   "chain": "solana",
+   "address": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv",
+   "symbol": "NETCHY",
+   "name": "NETCHY",
+   "price_usd": "0.0001207",
+   "fdv": 120776,
+   "url": "https://dexscreener.com/solana/enr437pgbuwnh4zpjb3a9umuwkcy6xybjxtdbq43upmz",
+   "score": 84,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 28 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 31.4%",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 23296,
+    "vol24_usd": 440744,
+    "dex": "raydium",
+    "age_hours": 43.9,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Raydium",
+    "top1_pct": 9.6,
+    "top10_pct": 31.4,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "DjPvehTfnyEgJHwrwUeWj5kyTQQDahtPw4vRve8UgpdU",
+    "holders": [
+     {
+      "address": "HAmYJiDVX7N5ribCgwB7hm4VsriAGatPKeh7RD2Yevwu",
+      "pct": 9.62,
+      "insider": false
+     },
+     {
+      "address": "AjYJ6Q7TyERaNC1qsfuHvhQufvXDD48M4dL2CE2cjSkJ",
+      "pct": 4.33,
+      "insider": false
+     },
+     {
+      "address": "4RefPTFuikhpyFYenKWzW76pUMoSyERXHbX3LxbzMtxW",
+      "pct": 3.05,
+      "insider": false
+     },
+     {
+      "address": "82Zdh2R1TJvQsiPeYT9jQcSL4pXy9ziA6CQDbuU84dAA",
+      "pct": 2.81,
+      "insider": false
+     },
+     {
+      "address": "9AoAeQnrNAQjCNFrYUQZg12riLbfMr3ADFjWwo5YKoUL",
+      "pct": 2.47,
+      "insider": false
+     },
+     {
+      "address": "H2sqG2DZHxUx4FoEBCaa5su6txC2h5QA1EiNSG9ohHWW",
+      "pct": 2.39,
+      "insider": false
+     },
+     {
+      "address": "9J4gWGGBRFBoG9DZSyLz5ep3NczwphgNLDwhfMmzSScg",
+      "pct": 1.74,
+      "insider": false
+     },
+     {
+      "address": "3AuwCPn2ymNj34MthEkzaxDPWHXXfgx2QjPtopPxXUv3",
+      "pct": 1.7,
+      "insider": false
+     },
+     {
+      "address": "4KpDfrt8undToFLncmMBf6SFJPbqBhUv455VjJWW4rdF",
+      "pct": 1.64,
+      "insider": false
+     },
+     {
+      "address": "AxfVr2UNkyB8anjhC4gnySjk7H9b66HYi24S8W6J44xJ",
+      "pct": 1.61,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "HAmYJiDVX7N5ribCgwB7hm4VsriAGatPKeh7RD2Yevwu",
+      "pct": 9.62,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "AjYJ6Q7TyERaNC1qsfuHvhQufvXDD48M4dL2CE2cjSkJ",
+      "pct": 4.33,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "4RefPTFuikhpyFYenKWzW76pUMoSyERXHbX3LxbzMtxW",
+      "pct": 3.05,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "82Zdh2R1TJvQsiPeYT9jQcSL4pXy9ziA6CQDbuU84dAA",
+      "pct": 2.81,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9AoAeQnrNAQjCNFrYUQZg12riLbfMr3ADFjWwo5YKoUL",
+      "pct": 2.47,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "H2sqG2DZHxUx4FoEBCaa5su6txC2h5QA1EiNSG9ohHWW",
+      "pct": 2.39,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "9J4gWGGBRFBoG9DZSyLz5ep3NczwphgNLDwhfMmzSScg",
+      "pct": 1.74,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "3AuwCPn2ymNj34MthEkzaxDPWHXXfgx2QjPtopPxXUv3",
+      "pct": 1.7,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "n_tx": 0,
+     "mints": [],
+     "error": "creator wallet has no history"
+    }
+   },
+   "_file": "NETCHY_1798201139.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:18:46+00:00",
+   "chain": "solana",
+   "address": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+   "symbol": "COINCHAIN",
+   "name": "Coinchain",
+   "price_usd": "0.000009332",
+   "fdv": 9316,
+   "url": "https://dexscreener.com/solana/f3z1bp2ucdcmznsgyhx9wjiggdeonthskjhvohvp4kc9",
+   "score": 50,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 37.8% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 66.9% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 83 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Thin liquidity ($5,703)",
+     "pts": 8
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 86x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 5703,
+    "vol24_usd": 492731,
+    "dex": "pumpswap",
+    "age_hours": 10.8,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 37.8,
+    "top10_pct": 66.9,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "3Tv8xbB6kwtYbzMyDy586MGsWypNJNxnTqR4W9rdJqhw",
+    "holders": [
+     {
+      "address": "6WSDF7fsL7fg2AYZLn6Nts7BFtEU8C7pKBxatecnbGhL",
+      "pct": 37.81,
+      "insider": false
+     },
+     {
+      "address": "4nQwTUBzve1rh7C2JuQerpQxpMDFVK1pcYNegnTQxHTp",
+      "pct": 4.93,
+      "insider": false
+     },
+     {
+      "address": "F2CdVyAN7RE6eJ3qUsYfP1bDx85fFtGjMYZdk21UVLCY",
+      "pct": 3.92,
+      "insider": false
+     },
+     {
+      "address": "3hAz3R7uracD2m9s9XSLsK1Yx6hjnGG3M59guGfRjrTK",
+      "pct": 3.85,
+      "insider": false
+     },
+     {
+      "address": "EZszg1rsYuyTHXkNWPomEfLDwpqZjAxrFVEXLWFf837T",
+      "pct": 3.59,
+      "insider": false
+     },
+     {
+      "address": "3h61fwBLjJCycZcWrkU77rWNUPkqXmqdGTUBR4yUSk7d",
+      "pct": 2.97,
+      "insider": false
+     },
+     {
+      "address": "FeqJ8f98ekzmeBwSf91HXBZussTt4ABNcG3Rx5DwRxdE",
+      "pct": 2.96,
+      "insider": false
+     },
+     {
+      "address": "37iKUWcCftHAvuoTqJNmLAnLrDKuZNmNFEBwTiJvo74D",
+      "pct": 2.71,
+      "insider": false
+     },
+     {
+      "address": "EXuGcWQLuyuWnoSvEFdTP88SF4UxYG3w6bVUuLZTRb1o",
+      "pct": 2.3,
+      "insider": false
+     },
+     {
+      "address": "BTx5hDmCcRDrca28gC1ytnToQkkX1rWTM4tMwdKopuDr",
+      "pct": 1.83,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "6WSDF7fsL7fg2AYZLn6Nts7BFtEU8C7pKBxatecnbGhL",
+      "pct": 37.81,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "4nQwTUBzve1rh7C2JuQerpQxpMDFVK1pcYNegnTQxHTp",
+      "pct": 4.93,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "F2CdVyAN7RE6eJ3qUsYfP1bDx85fFtGjMYZdk21UVLCY",
+      "pct": 3.92,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "3hAz3R7uracD2m9s9XSLsK1Yx6hjnGG3M59guGfRjrTK",
+      "pct": 3.85,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "EZszg1rsYuyTHXkNWPomEfLDwpqZjAxrFVEXLWFf837T",
+      "pct": 3.59,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "3Tv8xbB6kwtYbzMyDy586MGsWypNJNxnTqR4W9rdJqhw"
+     },
+     {
+      "address": "3h61fwBLjJCycZcWrkU77rWNUPkqXmqdGTUBR4yUSk7d",
+      "pct": 2.97,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "FeqJ8f98ekzmeBwSf91HXBZussTt4ABNcG3Rx5DwRxdE",
+      "pct": 2.96,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "37iKUWcCftHAvuoTqJNmLAnLrDKuZNmNFEBwTiJvo74D",
+      "pct": 2.71,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "3Tv8xbB6kwtYbzMyDy586MGsWypNJNxnTqR4W9rdJqhw",
+     "n_tx_total": 24,
+     "n_mints": 2,
+     "n_checked": 2,
+     "live": 2,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112",
+      "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump"
+     ],
+     "first_tx_ts": 1798076043,
+     "last_tx_ts": 1798189255
+    }
+   },
+   "_file": "COINCHAIN_1798201126.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
+  {
+   "ts": "2026-12-25T12:18:18+00:00",
+   "chain": "solana",
+   "address": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
+   "symbol": "FRONTIER",
+   "name": "AI Frontier",
+   "price_usd": "0.9449",
+   "fdv": 728,
+   "url": "https://dexscreener.com/solana/fcijlazd28mnbsftcqkbr1ifwcngutemqepio8wqfe44",
+   "score": 51,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Mint authority LIVE \u2014 dev can mint infinite supply",
+     "pts": 15
+    },
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 10.9%",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 153 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "Top 10 hold 35.4%",
+     "pts": 6
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 88463,
+    "vol24_usd": 743410,
+    "dex": "raydium",
+    "age_hours": 1697.9,
+    "mint_revoked": false,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 10.9,
+    "top10_pct": 35.4,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "H1TRD2XtpMy5RJurDNtboDAUuvfzUCUZn8d82oBW3FZd",
+    "holders": [
+     {
+      "address": "5LSSpRUeYfa14H6FbPARMAoPTyomgXwLoiFXCRhvJzhf",
+      "pct": 10.87,
+      "insider": false
+     },
+     {
+      "address": "21qW4NZB787CBfVhoGM43Q8G3c98gXDUbsqFATopnZZy",
+      "pct": 5.89,
+      "insider": false
+     },
+     {
+      "address": "GBsYhP7A8VgdbLiZ98sWrQF7Fa6yZT8FNgDTY6eKxba5",
+      "pct": 2.95,
+      "insider": false
+     },
+     {
+      "address": "8zYfrRM5a5ZgYx1rJ8jDa96VusAbeZ6uvXNd3vweQ2V7",
+      "pct": 2.94,
+      "insider": false
+     },
+     {
+      "address": "CGYKcvSRxcVxms3TQQTEwwLrMHW8fnXfjZgTYC9VYKp",
+      "pct": 2.86,
+      "insider": false
+     },
+     {
+      "address": "92NKfPQS2szB3JiRoXyKGuqafUBvS85anTRF3jCSCG6f",
+      "pct": 2.14,
+      "insider": false
+     },
+     {
+      "address": "5VaUDgoQDkHnU9HPrhG1WxfvTwA6mqqvi2qykrQtRmHT",
+      "pct": 2.11,
+      "insider": false
+     },
+     {
+      "address": "9eH9RJ2VymL3adKVssX4HwEdTbd4WHRbXmEcBCtMCAvF",
+      "pct": 2.06,
+      "insider": false
+     },
+     {
+      "address": "FUhZvySv3FGQmZfNuW2nomyUCqMCievyu33q2Jd4igYG",
+      "pct": 1.98,
+      "insider": false
+     },
+     {
+      "address": "AceM513Zrqm1CXEZ6N4SxQUVJF6vupMmP9bzi6Ht6EFm",
+      "pct": 1.6,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "5LSSpRUeYfa14H6FbPARMAoPTyomgXwLoiFXCRhvJzhf",
+      "pct": 10.87,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "21qW4NZB787CBfVhoGM43Q8G3c98gXDUbsqFATopnZZy",
+      "pct": 5.89,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "GBsYhP7A8VgdbLiZ98sWrQF7Fa6yZT8FNgDTY6eKxba5",
+      "pct": 2.95,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "8zYfrRM5a5ZgYx1rJ8jDa96VusAbeZ6uvXNd3vweQ2V7",
+      "pct": 2.94,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "unknown"
+     },
+     {
+      "address": "CGYKcvSRxcVxms3TQQTEwwLrMHW8fnXfjZgTYC9VYKp",
+      "pct": 2.86,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "92NKfPQS2szB3JiRoXyKGuqafUBvS85anTRF3jCSCG6f",
+      "pct": 2.14,
+      "insider": false,
+      "first_seen": "2026-12-24",
+      "funder": "15qfxBi4CfdYnBZAJn3FTB5u6TR6gpgcyJ46bYsC81z"
+     },
+     {
+      "address": "5VaUDgoQDkHnU9HPrhG1WxfvTwA6mqqvi2qykrQtRmHT",
+      "pct": 2.11,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     },
+     {
+      "address": "9eH9RJ2VymL3adKVssX4HwEdTbd4WHRbXmEcBCtMCAvF",
+      "pct": 2.06,
+      "insider": false,
+      "first_seen": null,
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "n_tx": 0,
+     "mints": [],
+     "error": "creator wallet has no history"
+    }
+   },
+   "_file": "FRONTIER_1798201098.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
   {
    "ts": "2026-12-25T12:17:30+00:00",
    "chain": "solana",
