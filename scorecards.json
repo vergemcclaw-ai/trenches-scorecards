@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-25T09:03:49.503211+00:00",
- "count": 7,
+ "updated": "2026-12-25T09:04:59.100427+00:00",
+ "count": 8,
  "cards": [
+  {
+   "ts": "2026-12-25T09:03:59+00:00",
+   "chain": "solana",
+   "address": "FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump",
+   "symbol": "BBLX",
+   "name": "Brain Blox",
+   "price_usd": "0.00001361",
+   "fdv": 13177,
+   "url": "https://dexscreener.com/solana/ek2lquwxzbt3rlu7w8qzo5gbq8piz2kkpv8qhrlestkx",
+   "score": 60,
+   "verdict": "CAUTION",
+   "verdict_class": "caution",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 31.2% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 60.6% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "MED",
+     "text": "Thin liquidity ($6,657)",
+     "pts": 8
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 6657,
+    "vol24_usd": 23789,
+    "dex": "pumpswap",
+    "age_hours": 37.2,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.6,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 31.2,
+    "top10_pct": 60.6,
+    "insider_holders": 0
+   },
+   "_file": "BBLX_1798189441.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
   {
    "ts": "2026-12-25T07:00:08+00:00",
    "chain": "solana",
