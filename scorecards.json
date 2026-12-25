@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-25T10:39:54.648464+00:00",
+ "updated": "2026-12-25T11:00:03.761306+00:00",
  "count": 24,
  "cards": [
+  {
+   "ts": "2026-12-25T10:59:22+00:00",
+   "chain": "solana",
+   "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "symbol": "BIRB",
+   "name": "Moonbirds",
+   "price_usd": "0.1055",
+   "fdv": 105554419,
+   "url": "https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
+   "score": 58,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 25.0% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 84.9% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 2390 insider network(s)",
+     "pts": 10
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 1750049,
+    "vol24_usd": 4512815,
+    "dex": "raydium",
+    "age_hours": 7944.1,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": null,
+    "top1_pct": 25.0,
+    "top10_pct": 84.9,
+    "insider_holders": 0
+   },
+   "_file": "BIRB_1798196362.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136416571858059677",
+   "posted_ts": "2026-12-25T10:59:45.016362+00:00"
+  },
   {
    "ts": "2026-12-25T10:39:53+00:00",
    "chain": "base",
@@ -550,52 +596,6 @@
     "insider_holders": 0
    },
    "_file": "HELP_1798195098.json",
-   "tweet_url": null,
-   "posted_ts": null
-  },
-  {
-   "ts": "2026-12-25T10:38:11+00:00",
-   "chain": "solana",
-   "address": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
-   "symbol": "BIRB",
-   "name": "Moonbirds",
-   "price_usd": "0.1076",
-   "fdv": 107606476,
-   "url": "https://dexscreener.com/solana/guwft7bblphgrcpapnnenbbe1uerv9e6llc2qpx2wzy1",
-   "score": 58,
-   "verdict": "SKETCHY",
-   "verdict_class": "sketchy",
-   "flags": [
-    {
-     "sev": "HIGH",
-     "text": "Whale holds 25.0% of supply \u2014 one wallet decides your chart",
-     "pts": 20
-    },
-    {
-     "sev": "HIGH",
-     "text": "Top 10 wallets control 84.9% \u2014 thin float casino",
-     "pts": 12
-    },
-    {
-     "sev": "HIGH",
-     "text": "RugCheck graph detected 2389 insider network(s)",
-     "pts": 10
-    }
-   ],
-   "stats": {
-    "liquidity_usd": 1759244,
-    "vol24_usd": 4622721,
-    "dex": "raydium",
-    "age_hours": 7943.8,
-    "mint_revoked": true,
-    "freeze_revoked": true,
-    "creator_pct": 0.0,
-    "launchpad": null,
-    "top1_pct": 25.0,
-    "top10_pct": 84.9,
-    "insider_holders": 0
-   },
-   "_file": "BIRB_1798195091.json",
    "tweet_url": null,
    "posted_ts": null
   },
