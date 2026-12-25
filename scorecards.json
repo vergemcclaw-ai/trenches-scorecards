@@ -1,7 +1,172 @@
 {
- "updated": "2026-12-25T12:25:32.572291+00:00",
- "count": 89,
+ "updated": "2026-12-25T12:26:27.644738+00:00",
+ "count": 90,
  "cards": [
+  {
+   "ts": "2026-12-25T12:26:23+00:00",
+   "chain": "solana",
+   "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+   "symbol": "DSI",
+   "name": "Digital Super Inu",
+   "price_usd": "0.0003487",
+   "fdv": 348607,
+   "url": "https://dexscreener.com/solana/dypj3tehdf5t5f85dfqodujjrbgeh3k39pnumwt6mecr",
+   "score": 88,
+   "verdict": "CLEAN",
+   "verdict_class": "clean",
+   "flags": [
+    {
+     "sev": "MED",
+     "text": "Top holder sits on 10.0%",
+     "pts": 12
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 66257,
+    "vol24_usd": 628576,
+    "dex": "pumpswap",
+    "age_hours": 4.7,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 10.0,
+    "top10_pct": 17.0,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "8SbsHVqoW8H2GLLT8WPFexcr1o9EeJmvgDBVp6WQMYP3",
+    "holders": [
+     {
+      "address": "9TGyE8pt1aTZzbMT7AFoZ1hzHjNa8Bav4suaczR1yUNp",
+      "pct": 10.01,
+      "insider": false
+     },
+     {
+      "address": "J2HCJb8tfC3dCPTPjNi8kws8f1GHkGCfbUvwY7sBJsZw",
+      "pct": 78.74,
+      "insider": false
+     },
+     {
+      "address": "DMVLiJHgTaBgda52bcauoL7pXAHh52q7fjcA1NqCjiCo",
+      "pct": 78.65,
+      "insider": false
+     },
+     {
+      "address": "3nqNS1FE77GrrizeDiqRkedqUZfXw13jRYx6SzhxU8Nr",
+      "pct": 78.17,
+      "insider": false
+     },
+     {
+      "address": "E1xSpYYpCoJfeSx1rVNgGGiGhod31XyJgbwersUas8vK",
+      "pct": 78.13,
+      "insider": false
+     },
+     {
+      "address": "ChyAVjhgbucbxL7qkp9yW7k3CAHbUCTatFkedfvzwzEu",
+      "pct": 78.06,
+      "insider": false
+     },
+     {
+      "address": "4P7MUSJmS9AC99aBAJCPXo4P92xbJ6vq68aWQapT7eAG",
+      "pct": 77.82,
+      "insider": false
+     },
+     {
+      "address": "DFBLTXFMkQWc4X4ZMaoyMwCksHNfVsCQHvP2YZdTNUYu",
+      "pct": 76.77,
+      "insider": false
+     },
+     {
+      "address": "5VhpTCBtvhp66xrBWZr2aFBkBWQWC7cFc3yjDE1Lnt8f",
+      "pct": 76.73,
+      "insider": false
+     },
+     {
+      "address": "DrwJrRfC5ESZCLpFedsPMYEWpDvdxC6r2b15e9zGQ71m",
+      "pct": 76.7,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "9TGyE8pt1aTZzbMT7AFoZ1hzHjNa8Bav4suaczR1yUNp",
+      "pct": 10.01,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "J2HCJb8tfC3dCPTPjNi8kws8f1GHkGCfbUvwY7sBJsZw",
+      "pct": 78.74,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "DMVLiJHgTaBgda52bcauoL7pXAHh52q7fjcA1NqCjiCo",
+      "pct": 78.65,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "3nqNS1FE77GrrizeDiqRkedqUZfXw13jRYx6SzhxU8Nr",
+      "pct": 78.17,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "E1xSpYYpCoJfeSx1rVNgGGiGhod31XyJgbwersUas8vK",
+      "pct": 78.13,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "ChyAVjhgbucbxL7qkp9yW7k3CAHbUCTatFkedfvzwzEu",
+      "pct": 78.06,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "4P7MUSJmS9AC99aBAJCPXo4P92xbJ6vq68aWQapT7eAG",
+      "pct": 77.82,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "DFBLTXFMkQWc4X4ZMaoyMwCksHNfVsCQHvP2YZdTNUYu",
+      "pct": 76.77,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "8SbsHVqoW8H2GLLT8WPFexcr1o9EeJmvgDBVp6WQMYP3",
+     "n_tx_total": 7,
+     "n_mints": 0,
+     "n_checked": 0,
+     "live": 0,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0,
+     "serial": false,
+     "mints": [],
+     "first_tx_ts": 1798183471,
+     "last_tx_ts": 1798184541
+    }
+   },
+   "_file": "DSI_1798201583.json",
+   "tweet_url": null,
+   "posted_ts": null
+  },
   {
    "ts": "2026-12-25T12:25:30+00:00",
    "chain": "solana",
