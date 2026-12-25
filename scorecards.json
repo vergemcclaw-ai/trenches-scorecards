@@ -1,7 +1,194 @@
 {
- "updated": "2026-12-25T11:27:08.129071+00:00",
+ "updated": "2026-12-25T11:30:03.522171+00:00",
  "count": 25,
  "cards": [
+  {
+   "ts": "2026-12-25T11:29:30+00:00",
+   "chain": "solana",
+   "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+   "symbol": "HELP",
+   "name": "HELP SOMEBODY",
+   "price_usd": "0.002957",
+   "fdv": 2953399,
+   "url": "https://dexscreener.com/solana/htzpycxwlnomgpn4fn18bbxivged99xsvwvhdqvhcq44",
+   "score": 52,
+   "verdict": "SKETCHY",
+   "verdict_class": "sketchy",
+   "flags": [
+    {
+     "sev": "HIGH",
+     "text": "Whale holds 66.9% of supply \u2014 one wallet decides your chart",
+     "pts": 20
+    },
+    {
+     "sev": "HIGH",
+     "text": "Top 10 wallets control 75.1% \u2014 thin float casino",
+     "pts": 12
+    },
+    {
+     "sev": "HIGH",
+     "text": "RugCheck graph detected 69 insider network(s)",
+     "pts": 10
+    },
+    {
+     "sev": "MED",
+     "text": "No website, no twitter \u2014 anon ghost token",
+     "pts": 6
+    },
+    {
+     "sev": "LOW",
+     "text": "Volume/Liq ratio 28x \u2014 wash-trading smell",
+     "pts": 0
+    }
+   ],
+   "stats": {
+    "liquidity_usd": 123353,
+    "vol24_usd": 3495188,
+    "dex": "pumpswap",
+    "age_hours": 3.6,
+    "mint_revoked": true,
+    "freeze_revoked": true,
+    "creator_pct": 0.0,
+    "launchpad": "Pump.Fun",
+    "top1_pct": 66.9,
+    "top10_pct": 75.1,
+    "insider_holders": 0
+   },
+   "forensics": {
+    "creator": "EzeuecZSHQF5qfEEq98x6YptDY69Q3eGB1U7tLQan9ir",
+    "holders": [
+     {
+      "address": "EBxpkxnEo6BYWvexu2NiG7kBdFLb7re6MdUMDgMSfAxB",
+      "pct": 66.87,
+      "insider": false
+     },
+     {
+      "address": "3dq3GrRbJYSBYt2xhTVYpZivKosZ5fvVFhoZ8cmMjXqx",
+      "pct": 2.14,
+      "insider": false
+     },
+     {
+      "address": "6TqLdwp5fRmGoT1T8kyoFPjducJ1Bv7wnnE9y85cnbEh",
+      "pct": 1.31,
+      "insider": false
+     },
+     {
+      "address": "DHDHPRfYS7rBeVaaN3EDJG6mwDhcVLrpuDHoi3XuBTrU",
+      "pct": 1.16,
+      "insider": false
+     },
+     {
+      "address": "GCxoMa24wMLp5F3SEYKR2JzhZM4GnqPUQEqWoC9ptvz3",
+      "pct": 82.42,
+      "insider": false
+     },
+     {
+      "address": "GbTChQnLJfAWJi7d95B4jpo8mTMD4o3R1y2N7itxxqWx",
+      "pct": 69.04,
+      "insider": false
+     },
+     {
+      "address": "7895RWM3jTdrHaJNGeJgkj5UfoWyTUfPQEZ3jT8Axk9s",
+      "pct": 57.01,
+      "insider": false
+     },
+     {
+      "address": "74vwi1tmd9m4jFh3jbPnMcacWRsrWsQ5GqqZiF6iDdKf",
+      "pct": 55.89,
+      "insider": false
+     },
+     {
+      "address": "A91chaPvWG7it5YYGCQkafv5ZehGZsoYkJjTKjC5MedP",
+      "pct": 55.73,
+      "insider": false
+     },
+     {
+      "address": "5AtYHkBvCvEucBHrPSQb1Rsp6iBvHjgKLdodekS12uyQ",
+      "pct": 44.05,
+      "insider": false
+     }
+    ],
+    "overlap": [],
+    "funders": [
+     {
+      "address": "EBxpkxnEo6BYWvexu2NiG7kBdFLb7re6MdUMDgMSfAxB",
+      "pct": 66.87,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "Ep8zrmfk1pkYF6vJt4U61GZ8yb2TXSVrsx3eN45SNWQr"
+     },
+     {
+      "address": "3dq3GrRbJYSBYt2xhTVYpZivKosZ5fvVFhoZ8cmMjXqx",
+      "pct": 2.14,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "6TqLdwp5fRmGoT1T8kyoFPjducJ1Bv7wnnE9y85cnbEh",
+      "pct": 1.31,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "DHDHPRfYS7rBeVaaN3EDJG6mwDhcVLrpuDHoi3XuBTrU",
+      "pct": 1.16,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "GCxoMa24wMLp5F3SEYKR2JzhZM4GnqPUQEqWoC9ptvz3",
+      "pct": 82.42,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "GbTChQnLJfAWJi7d95B4jpo8mTMD4o3R1y2N7itxxqWx",
+      "pct": 69.04,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "7895RWM3jTdrHaJNGeJgkj5UfoWyTUfPQEZ3jT8Axk9s",
+      "pct": 57.01,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     },
+     {
+      "address": "74vwi1tmd9m4jFh3jbPnMcacWRsrWsQ5GqqZiF6iDdKf",
+      "pct": 55.89,
+      "insider": false,
+      "first_seen": "2026-12-25",
+      "funder": "unknown"
+     }
+    ],
+    "syndicates": [],
+    "deployer": {
+     "creator": "EzeuecZSHQF5qfEEq98x6YptDY69Q3eGB1U7tLQan9ir",
+     "n_tx_total": 393,
+     "n_mints": 1,
+     "n_checked": 1,
+     "live": 1,
+     "dead": 0,
+     "zombie": 0,
+     "dead_rate": 0.0,
+     "serial": false,
+     "mints": [
+      "So11111111111111111111111111111111111111112"
+     ],
+     "first_tx_ts": 1798185317,
+     "last_tx_ts": 1798196842
+    }
+   },
+   "_file": "HELP_1798198174.json",
+   "tweet_url": "https://x.com/VergeMcClaw/status/2136424172318597300",
+   "posted_ts": "2026-12-25T11:29:57.298178+00:00"
+  },
   {
    "ts": "2026-12-25T11:26:42+00:00",
    "chain": "solana",
@@ -737,62 +924,6 @@
     "top10_pct": 0.9
    },
    "_file": "VVV_1798195100.json",
-   "tweet_url": null,
-   "posted_ts": null
-  },
-  {
-   "ts": "2026-12-25T10:38:18+00:00",
-   "chain": "solana",
-   "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
-   "symbol": "HELP",
-   "name": "HELP SOMEBODY",
-   "price_usd": "0.002891",
-   "fdv": 2887370,
-   "url": "https://dexscreener.com/solana/htzpycxwlnomgpn4fn18bbxivged99xsvwvhdqvhcq44",
-   "score": 52,
-   "verdict": "SKETCHY",
-   "verdict_class": "sketchy",
-   "flags": [
-    {
-     "sev": "HIGH",
-     "text": "Whale holds 66.9% of supply \u2014 one wallet decides your chart",
-     "pts": 20
-    },
-    {
-     "sev": "HIGH",
-     "text": "Top 10 wallets control 75.3% \u2014 thin float casino",
-     "pts": 12
-    },
-    {
-     "sev": "HIGH",
-     "text": "RugCheck graph detected 67 insider network(s)",
-     "pts": 10
-    },
-    {
-     "sev": "MED",
-     "text": "No website, no twitter \u2014 anon ghost token",
-     "pts": 6
-    },
-    {
-     "sev": "LOW",
-     "text": "Volume/Liq ratio 27x \u2014 wash-trading smell",
-     "pts": 0
-    }
-   ],
-   "stats": {
-    "liquidity_usd": 121629,
-    "vol24_usd": 3305531,
-    "dex": "pumpswap",
-    "age_hours": 2.7,
-    "mint_revoked": true,
-    "freeze_revoked": true,
-    "creator_pct": 0.0,
-    "launchpad": "Pump.Fun",
-    "top1_pct": 66.9,
-    "top10_pct": 75.3,
-    "insider_holders": 0
-   },
-   "_file": "HELP_1798195098.json",
    "tweet_url": null,
    "posted_ts": null
   },
