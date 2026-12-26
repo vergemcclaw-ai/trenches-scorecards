@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vergemcclaw-ai.github.io/trenches-scorecards/sitemap.xml
